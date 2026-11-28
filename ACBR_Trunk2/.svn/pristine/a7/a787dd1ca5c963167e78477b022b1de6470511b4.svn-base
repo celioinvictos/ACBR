@@ -1,0 +1,473 @@
+{******************************************************************************}
+{ Projeto: Componentes ACBr                                                    }
+{  Biblioteca multiplataforma de componentes Delphi para intera��o com equipa- }
+{ mentos de Automa��o Comercial utilizados no Brasil                           }
+{                                                                              }
+{  Voc� pode obter a �ltima vers�o desse arquivo na pagina do  Projeto ACBr    }
+{ Componentes localizado em      http://www.sourceforge.net/projects/acbr      }
+{                                                                              }
+{  Esta biblioteca � software livre; voc� pode redistribu�-la e/ou modific�-la }
+{ sob os termos da Licen�a P�blica Geral Menor do GNU conforme publicada pela  }
+{ Free Software Foundation; tanto a vers�o 2.1 da Licen�a, ou (a seu crit�rio) }
+{ qualquer vers�o posterior.                                                   }
+{                                                                              }
+{  Esta biblioteca � distribu�da na expectativa de que seja �til, por�m, SEM   }
+{ NENHUMA GARANTIA; nem mesmo a garantia impl�cita de COMERCIABILIDADE OU      }
+{ ADEQUA��O A UMA FINALIDADE ESPEC�FICA. Consulte a Licen�a P�blica Geral Menor}
+{ do GNU para mais detalhes. (Arquivo LICEN�A.TXT ou LICENSE.TXT)              }
+{                                                                              }
+{  Voc� deve ter recebido uma c�pia da Licen�a P�blica Geral Menor do GNU junto}
+{ com esta biblioteca; se n�o, escreva para a Free Software Foundation, Inc.,  }
+{ no endere�o 59 Temple Street, Suite 330, Boston, MA 02111-1307 USA.          }
+{ Voc� tamb�m pode obter uma copia da licen�a em:                              }
+{ http://www.opensource.org/licenses/lgpl-license.php                          }
+{                                                                              }
+{ Daniel Sim�es de Almeida - daniel@projetoacbr.com.br - www.projetoacbr.com.br}
+{       Rua Coronel Aureliano de Camargo, 963 - Tatu� - SP - 18270-170         }
+{******************************************************************************}
+Agradecimentos:
+
+* Administradores:
+- Daniel Sim�es de Almeida
+
+{******************************************************************************
+|* ACBrLibNFe
+|*
+|* PROP�SITO: Registro de Altera��es
+******************************************************************************}
+
+S�mbolo : Significado
+
+[+]     : Novo recurso
+[*]     : Recurso modificado/melhorado
+[-]     : Corre��o de Bug (assim esperamos)
+
+09/10/2025
+-- ACBrLibNFeConsoleMT.lpi, ACBrLibNFeConsoleMTDemo.lpi --
+[+] TK-7487 - Habilita 16KB de alinhamento nos LPI console da ACBrLibNFe, obs: para ndk <=r22b
+   Adiciona flags de linker -k-z" common-page-size=16384" e -k-z" max-page-size=16384" 
+   no perfil de compilação android-arm64-v8a para resolver problemas de alinhamento de página e compatibilizar com Android 15+.
+   
+   Por: doszapro
+
+01/10/2025
+-- ACBrLibNFeBase.pas --
+[-] Atualiza��o de pcn para ACBrXMLDocuments da distribui��o DFe gerou modifica��o no codigo. Realizada corre��o.
+  Por: Alexandre de Paula / Elton Barbosa / Italo Jurisato
+
+23/07/2025
+-- ACBrLibNFe --
+[-] Fix #TK-7406 - Corrige ordem no m�todo EnviarEmail. O load do xml ocorria depois do ConfigurarImpressao, por esse motivo o primeiro envio de e-mail nunca ia no padr�o DANFECe (mesmo sendo configurado). 
+Veja: https://www.projetoacbr.com.br/forum/topic/83656-libnfe-problema-para-enviar-e-mail-de-nfc-e-a4/#comment-547758
+    Por: J�lio Cavalcanti e Elton Barbosa
+
+-- ACBrLibNFeBase --
+[-] Corrige ordem de valida��es
+[*] Remo��o do owner no Create(TACBrNFe n�o precisa do owner)
+[*] Remove else desnecess�rio
+
+-- ACBrLibNFeDataModule --
+[*] Implementa inje��o do TACBrNFe por construtor
+[*] Refatora referencias para o objeto recebido
+
+05/06/2025
+-- Diversos --
+[*] #TK-7037 - Implementada classe em c# para leitura do retorno do evento ECONF e Cancelamento do ECONF - https://www.projetoacbr.com.br/forum/topic/83169-atualiza%C3%A7%C3%A3o-fontes-c-nuget-acbrlibnfemt-econf/
+    Por: Renato Rubinho
+
+04/04/2025
+-- ConsultaNFeProcEventoResposta.cs, ConsultaNFeResposta.cs, ConsultaNFeRetEventoResposta.cs --
+[*] #TK-6748 - Implementada classe em c# para leitura dos dados de RetEvento, na consulta de NFe 
+    https://www.projetoacbr.com.br/forum/topic/82222-detalhes-do-evento-da-nfe-n%C3%A3o-vem-na-consulta-classes-c
+    Por: Renato Rubinho
+
+17/03/2025
+-- ACBrLibNFeDataModule.pas --
+[*] #TK-6752 - Homologa��o NFe CSRT
+    https://www.projetoacbr.com.br/forum/topic/82309-homologa%C3%A7%C3%A3o-nfe-com-csrt/
+    Implementada fun��o B64CryptToString.
+    Por: Antonio Carlos Junior.
+
+03/03/2025
+-- ACBrLibNFeBase.pas --
+[+] #TK-6678: Criado componente de envio em tempo de execu��o, envia email atraves dos parametros conforme manual. 
+	https://www.projetoacbr.com.br/forum/topic/82072-acbrnfe-erro-enviaremail-com-mais-de-uma-nf-e-urgente	
+	Por: Daniel Morais InfoCodiano
+
+22/01/2025
+-- ACBrLibNFeConsts, ACBrLibNFeConfig --
+[+] #TK-6504: Adiciona propriedade DetRastros na se��o [DANFeNFe] - https://www.projetoacbr.com.br/forum/topic/81399-propriedade-detmedicamentos-acbrnfe/
+  Por: Diego Folieni 
+
+20/12/2024
+-- ACBrLibNFeConsoleMT.lpi, ACBrLibNFeConsoleMTDemo.lpi --
+[*] Adicionado path \Fontes\ACBrDFe\ACBrNFe\Base para uso da unit ACBrNFe.Consts
+   Por: Antonio Carlos Junior
+
+10/12/2024
+-- ACBrLibNFeDataModule --
+[*] #TK-6337: Ajuste para que a config ViaConsumidor definida seja considera caso par�metro do comando vazio.
+  Por: Diego Folieni 
+
+09/12/2024
+-- ACBrNFeMT.php --
+[*] TK-6219: Aumentado buffer do retorno da Consulta de NFe pela chave para n�o truncar mais o conte�do retornado
+  Por: Renato Rubinho
+
+05/12/2024
+-- ACBrLibNFeConsoleMT.lpi, ACBrLibNFeConsoleMTDemo.lpi--
+[*] Por conta do commit 36367, foi realizada a inclus�o da nova unit de constants para compila��o ACBrLibNFe Android.
+    Por: Antonio Carlos Junior
+
+25/11/2024
+-- ACBrNFeBase.php --
+[*] #TK-6220: Corrigido t�tulo do campo de UF para UF do Emitente.
+  Por: Renato Rubinho
+
+23/10/2024
+-- ACBrNFeBase.php, ACBrNFeMT.php, ACBrNFeServicosMT.php, ACBrNFeServicosST.php --
+[+] Sem TK: Adicionado m�todo ObterCertificados nos programas de exemplo ST e MT em php
+  Por: Renato Rubinho
+
+03/10/2024
+-- ACBrLibNFeConsoleMTDemo.lpi --
+[+] Adicionado novo Projeto, 100% CONSOLE e MT vers�o Demonstra��o.
+[+] Compat�vel com compila��o em Linux 64 e Android 32 e 64
+   Por: Antonio Carlos Junior
+
+06/09/2024
+-- ACBrNFeBase.php, ACBrNFeServicosMT.php, ACBrNFeServicosST.php --
+[+] #TK-4956-1: Adicionados campos no programa de exemplo em PHP para configura��o do LogPath e LogNivel 
+  Por: Renato Rubinho
+
+23/08/2024
+-- Diversos --
+[+] #TK-4956-1: Implementados programas de exemplo em PHP da NFe ST e MT.
+  Por: Renato Rubinho
+
+15/08/2024
+-- ACBrLibNFeRespostas --
+[*] #TK-5833: Adiciona a propriedade NomeArquivo na resposta.
+  Por: Diego Folieni
+
+10/08/2024
+-- ACBrLibNFeConsoleMT.lpi --
+[+] Adicionado novo Projeto, 100% CONSOLE e MT
+[+] Compat�vel com compila��o em Linux 64 e Android 32 e 64
+
+-- ACBrLibNFeBase, ACBrLibNFeMT, ACBrLibNFeST, ACBrLibNFeStaticImportMT,
+   ACBrLibNFeStaticImportST --
+[*] Ajustes para usar 'PAnsiChar' no lugar de 'PChar' e 'Integer' ao inves de 'LongInt'
+[*] Ajustes para usar 'ConverterStringEntrada' e 'ConverterStringSaida'
+[*] Remo��o de Units n�o utilizadas
+
+-- ACBrLibNFeConfig --
+[*] Ajuste para compila��o com a diretiva 'NOREPORT', para n�o incluir o Fortes
+    Report na compila��o final
+
+-- ACBrLibNFeRespostas --
+[*] Ajustes para usar nova nomenclatura de 'Codificacao'
+
+-- ACBrLibNFeDataModule --
+[*] Ajustes para compila��o em Delphi
+[*] Ajuste para compila��o com a diretiva 'NOREPORT', para n�o incluir o Fortes
+    Report na compila��o final
+[+] Criado m�todo 'TLibNFeDM.FreeReports', para liberar todos os DANFEs criados
+[*] Refatora��o no m�todo 'LibNFeDM.ConfigurarImpressao', para simplificar
+    c�digo e ficar compat�vel com a diretiva 'NOREPORT', usando FPDF.
+    Melhorias no Log
+
+11/06/2024
+-- ACBrLibNFeRespostas --
+[*] Substituidas as units pcnEventoNFe, pcnRetEnvEventoNFe e pcnRetConsSitNFe
+    pelas novas units ACBrNFe.EventoClass, ACBrNFe.RetEnvEvento e ACBrNFe.RetConsSit
+   Por: Italo Giurizzato Junior
+
+19/04/2024
+--- ACBrLibNFeBase ---
+[*] Corre��o Resposta Tipo JSON - #TK-5254
+    Por: Antonio Carlos Junior
+
+04/01/2024
+--- ACBrLibNFeDataModule, ACBrLibNFeConfig, ACBrLibNFeBase ---
+[*] Remo��o Integrador
+    Por: Antonio Carlos Junior
+
+03/04/2023
+--- ACBrLibNFeConfig, ACBrLibNFeConsts, ACBrLibNFeDataModule ---
+[+] Adicionado propriedade ImprimeDescAcrescItemNFe - #TK-3788
+    Por: Antonio Carlos Junior
+
+26/01/2023
+--- ACBrLibNFeBase ---
+[*] Realizado ajuste no m�todo ImprimirPDF - #TK-271
+Por: Antonio Carlos Junior / Juliomar Marchetti
+
+22/12/2022
+--- ACBrLibNFeConsts, ACBrLibNFeConfig ---
+[+] Adicionado propriedade ImprimeXPedNItemPed - #TK-3373-2
+Por: Antonio Carlos Junior 
+
+21/12/2022
+--- ACBrLibNFeConsts, ACBrLibNFeConfig --- 
+[+] Adicionado propriedade ImprimeInscSuframa - #TK-2947-3
+    Por: Antonio Carlos Junior
+
+06/02/2022
+--- ACBrLibNFeBase ---
+[-] Corre��o para convers�o das respostas com Erros, em ANSI, se assim estiver
+    configurado
+    (por: DSA)
+
+30/11/2022
+--- ACBrLibNFeBase ---
+[*] Concatena��o E.Message junto ao xMotivo para saber real motivo do Exception - #TK-3293
+	Por: Antonio Carlos Junior
+
+31/10/2022
+--- ACBrLibNFeBase ---
+[*] Limpar as propriedades do componente referente a consultas anteriores
+    Por: Renato Rubinho
+
+24/10/2022
+--- ACBrLibNFe ---
+[*] Leitura de arquivo de Distribui��o DFe #TK-3182
+    Por: Renato Rubinho
+
+20/07/2022
+--- ACBrLibNFe ---
+[*] Remo��o de Warning @deprecated ref. ACBrUtils
+
+05/07/2022
+--- ACBrLibNFeDataModule ---
+[*] Ajuste na valida��o de uso do Integrador Fiscal para n�o obrigar o Uso do Integrador para a UF: CE
+    (por: Jos� M S Junior)
+
+22/12/2021
+--- ACBrLibNFeDataModule ---
+[-] Corre��o para heren�a visual em Lazarus de "TLibDataModule"
+    (por: DSA)
+
+09/12/2021
+--- ACBrLiNFeBase ---
+[*] Ajustado os m�todos da ACBrLibNFe para que possam ser usados CPF e CNPJ.
+	Por: Rafael Dias, Jose Junior
+
+08/12/2021
+--- ACBrLiNFeBase ---
+[+] Adicionado os m�todos NFE_SalvarPDF, NFE_SalvarEventoPDF e NFE_SalvarInutilizacaoPDF. Esses m�todos tem os mesmo par�metros dos m�todos de impress�o PDF adicionando 2 novos apenas para receber o PDF em Base64.
+	Por: Rafael Dias
+
+24/03/2021
+--- ACBrLiNFeResposta, ACBrLibNFeConst ---
+[+] Adicionado classe Resposta realizando agrupamento dos retornos Ass�ncro da NFe, 
+isso deve resolver problema da gera��o de Retornos no Formato Json e XML para esse tipo de retorno 
+	Por: Jos� M S Junior
+	
+12/02/2021
+--- ACBrLiNFeBase ---
+[-] Corre��o no metodo Validar o mesmo estava fazendo o retorno errado.
+	Por: Rafael Dias
+
+30/10/2020
+--- ACBrLibNFeDataModule ---
+[-] Corre��o do metodo ConfigurarImpressao para quando for impress�o de inutiliza��o.
+	Por: Rafael Dias
+
+29/10/2020
+--- ACBrLibNFeBase ---
+[-] Corre��o nos m�todos de impress�o de evento e inutiliza��o para carregar o conte�do do xml quando passado o mesmo.
+	Por: Rafael Dias
+[-] Corre��o nos m�todos de envio de email para carregar o conteudo do xml quando passado o mesmo.
+	Por: Rafael Dias
+
+21/10/2020
+--- ACBrLibNFeDataModule ---
+[-] Corre��o da impress�o em PDF da NFCe quando setado tipo de impress�o EscPos ou Fortes.
+	Por: Rafael Dias
+[-] Corre��o de erro na impress�o EscPos.
+	Por: Rafael Dias
+
+20/10/2020
+--- ACBrLibNFeDataModule ---
+[-] Corre��o na gera��o de PDF quando � NFCe.
+    Por: Rafael Dias
+
+13/10/2020
+--- ACBrLibNFeRepostas ---
+[*] Compatibiliza��o da se��o [NFe...] no resposta de Envio Sincrono da NFe retornando apenas numero da NFe no retorno.
+    Por: Jos� M S Junior
+
+19/08/2020
+--- ACBrLibNFeConfig ---
+[+] Adicionado a nova propriedade Fonte.TamanhoFonteInformacoesComplementares.
+    Por: Rafael Dias
+
+28/02/2020
+--- ACBrLibNFeConfig ---
+[+] Adicionado as configura��es de FonteLinha para impress�o NFCe Fortes.
+    Por: Rafael Dias
+
+27/02/2020
+--- ACBrLibNFeClass ---
+[+] Adicionado o metodo um novo parametro ao metodo NFE_Consultar, para definir se deve ou n�o extrair os eventos, se houverem, da resposta.
+    Por: Rafael Dias
+
+17/01/2020
+--- ACBrLibNFeClass ---
+[+] Adicionado o metodo NFE_GetPath e NFE_GetPathEvento.
+    Por: Rafael Dias
+[-] Corrigido erro ao enviar email com PDF.
+    Por: Rafael Dias
+
+08/01/2020
+--- ACBrLibNFeConfig ---
+[+] Adicionado propriedades que estavam faltando na configura��o de impress�o.
+    Por: Rafael Dias
+
+07/01/2020
+--- ACBrLibNFeClass ---
+[+] Adicionado o metodo NFE_ObterCertificados.
+   Por: Rafael Dias
+
+03/01/2020
+--- ACBrLibNFeClass ---
+[+] Adicionado o metodo NFE_ImportarConfig.
+   Por: Rafael Dias
+
+30/12/2019
+--- ACBrLibNFeClass ---
+[+] Adicionado os metodos NFE_ObterIni e NFE_GravarIni.
+   Por: Rafael Dias
+
+26/12/2019
+-- ACBrLibNFeDataModule --
+[-] Corre��o para acatar o layout de impress�o quando � PDF e caso n�o o layout n�o seja nenhum fortes setar por padr�o a impress�o em fortes.
+    Por: Rafael Dias
+
+19/12/2019
+--- ACBrLibNFeRespostas ---
+[+] Incluido a propriedade Protocolo no retorno do Envio.
+   Por: Italo Jurisato Junior
+
+16/11/2019
+-- ACBrLibNFeClass --
+[-] Corrigido erro de n�o preencher dados de respostas no metodo NFE_GerarChave.
+    Por: Rafael Dias
+
+01/11/2019
+-- ACBrLibNFeConfig --
+[+] Adicionado as novas propriedades de impress�o da DANFe.
+    Por: Rafael Dias
+
+18/10/2019
+-- ACBrLibNFeClass --
+[-] Corre��o no metodo NFE_Consultar.
+    Por: Rafael Dias
+
+15/10/2019
+-- ACBrLibNFeDataModule --
+[-] Ajustes no metodo ValidarIntegradorNFCe.
+    Por: Rafael Dias
+
+01/10/2019
+-- ACBrLibNFeClass --
+[-] Corre��o no metodo NFE_CarregarEventoINI.
+    Por: Rafael Dias
+
+29/09/2019
+-- ACBrLibNFeClass --
+[*] Melhorias nos metodos distribui��o DFe.
+    Por: Rafael Dias
+
+27/09/2019
+-- ACBrLibNFeClass --
+[-] Corre��o do metodo inutiliza��o.
+    Por: Rafael Dias
+[-] Corre��o do metodo cancelar.
+    Por: Rafael Dias
+
+13/09/2019
+-- ACBrLibNFeClass --
+[-] Corrigido erro ao salvar a ultima resposta.
+    Por: Rafael Dias
+
+21/05/2019
+-- ACBrLibNFeRespostas --
+[-] Adicionado campo Protocolo na resposta do m�todo InutilizarNFe
+    Por: Jos� M S Junior
+
+24/04/2019
+-- ACBrLibNFeRespostas --
+[+] Adicionado campos de Resposta da Sefaz na ConsultaNFe (cMsg e xMsg).
+    Por: Jos� M S Junior
+
+23/04/2019
+-- ACBrLibNFeRespostas --
+[-] Corrigido metodo ProcessarResposta da classe TDistribuicaoDFeResposta, para retornar corretamente o ultNsu e os itens do retorno.
+    Por: Rafael Dias
+
+18/04/2019
+-- ACBrLibNFeRespostas --
+[-] Corrigido metodo ProcessarResposta com path do XML retorno.
+    Por: Jose M S Junior
+
+15/04/2019
+-- ACBrLibNFeClass --
+[-] Corrigido metodo NFe_Cancelar adicionado a declara��o de conven��o de chamada.
+    Por: Rafael Dias
+
+11/04/2019
+-- ACBrLibNFeClass --
+[-] Corrigido metodo NFe_ConsultarRecibo.
+    Por: Rafael Dias
+
+10/04/2019
+-- ACBrLibNFeRespostas --
+[-] Corrigido erro ao enviar a NFe/NFCe para tratar o retorno correto.
+    Por: Rafael Dias
+[*] Melhoria na forma de tratar os retornos da lib.
+    Por: Rafael Dias
+[-] Corrigido nome campo chNFe, no retorno dos itens da NFe.
+    Por: Jose m S Junior
+
+28/03/2019
+-- ACBrLibNFe --
+[-] Corrigido erro ao salvar senha do certificado.
+    Por: Rafael Dias
+	
+27/03/2019
+-- ACBrLibNFe --
+[+] Ajustados metodos de impress�o para ficar mais parecido com os metodos do ACBrMonitor.
+   Por: Rafael Dias
+[+] Adicionado metodos para carregar eventos.
+   Por: Rafael Dias
+
+07/08/2018
+-- ACBrLibNFeRespostas / ACBrLibNFeConst --
+[+] Adicionado todas as poss�veis tags de retorno da Consulta de NFe
+   Por: Jos� M S Junior
+
+07/08/2018
+-- ACBrLibNFeRespostas --
+[*] Adicionado tags de retorno que estavam faltando.
+   Por: Jos� M S Junior
+
+05/07/2018
+-- ACBrLibNFeRespostas --
+[*] Em algumas classes estava faltando definir que as propriedades s�o Published
+    em vez de Public.
+   Por: Italo Jurisato Junior
+
+02/07/2018
+-- ACBrLibNFeConst / ACBrLibNFeRespostas
+[+] Adicionado novas constantes e classes referente as respostas de envio e retorno.
+   Por: Italo Jurisato Junior
+
+23/03/2018
+--- ACBrLibNFe ---
+
+[+] Adicionado m�todo para valida��o do Xml.
+[+] Adicionado m�todo para valida��o das Regras de Negocio.
+[+] Adicionado m�todo para valida��o a assinatura.
+[+] Adicionado servi�o de consulta da NFe por chave.

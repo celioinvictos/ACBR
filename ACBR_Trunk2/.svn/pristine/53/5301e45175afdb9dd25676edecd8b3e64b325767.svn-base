@@ -1,0 +1,2699 @@
+object ACBrNFeDANFCeFortesFr: TACBrNFeDANFCeFortesFr
+  Left = 523
+  Top = 163
+  Caption = 'ACBrNFeDANFCeFortesFr'
+  ClientHeight = 749
+  ClientWidth = 797
+  Color = clBtnFace
+  Font.Charset = DEFAULT_CHARSET
+  Font.Color = clWindowText
+  Font.Height = -11
+  Font.Name = 'MS Sans Serif'
+  Font.Style = []
+  OnCreate = FormCreate
+  OnDestroy = FormDestroy
+  TextHeight = 13
+  object rlVenda: TRLReport
+    Left = 8
+    Top = 8
+    Width = 378
+    Height = 1890
+    Margins.LeftMargin = 1.000000000000000000
+    Margins.TopMargin = 2.000000000000000000
+    Margins.RightMargin = 1.000000000000000000
+    Margins.BottomMargin = 20.000000000000000000
+    AllowedBands = [btHeader, btDetail, btSummary, btFooter]
+    Font.Charset = DEFAULT_CHARSET
+    Font.Color = clBlack
+    Font.Height = -9
+    Font.Name = 'Arial'
+    Font.Style = []
+    PageSetup.PaperSize = fpCustom
+    PageSetup.PaperWidth = 80.000000000000000000
+    PageSetup.PaperHeight = 400.000000000000000000
+    PrintDialog = False
+    ShowProgress = False
+    BeforePrint = rlVendaBeforePrint
+    OnDataRecord = rlVendaDataRecord
+    object rlbQRCode: TRLBand
+      Left = 5
+      Top = 503
+      Width = 368
+      Height = 137
+      Margins.LeftMargin = 1.000000000000000000
+      Margins.RightMargin = 1.000000000000000000
+      AutoSize = True
+      BandType = btSummary
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clBlack
+      Font.Height = -9
+      Font.Name = 'Arial'
+      Font.Style = []
+      ParentFont = False
+      object imgQRCode: TRLImage
+        Left = 5
+        Top = 0
+        Width = 358
+        Height = 137
+        Align = faTop
+        Center = True
+        Scaled = True
+      end
+    end
+    object rlsbDetItem: TRLSubDetail
+      Left = 5
+      Top = 113
+      Width = 368
+      Height = 104
+      Margins.LeftMargin = 2.000000000000000000
+      Margins.RightMargin = 2.000000000000000000
+      AllowedBands = [btDetail, btSummary]
+      OnDataRecord = rlsbDetItemDataRecord
+      object rlbDetItem: TRLBand
+        Left = 9
+        Top = 0
+        Width = 350
+        Height = 24
+        AutoSize = True
+        BeforePrint = rlbDetItemBeforePrint
+        object mLinhaItem: TRLMemo
+          Left = 0
+          Top = 0
+          Width = 350
+          Height = 12
+          Align = faTop
+          Behavior = [beSiteExpander]
+          Lines.Strings = (
+            '123456789012345678901234567890123456789012345678901234')
+        end
+        object mLinhaTotalItem: TRLMemo
+          Left = 0
+          Top = 12
+          Width = 234
+          Height = 12
+          Align = faLeft
+          Behavior = [beSiteExpander]
+          Lines.Strings = (
+            '123456789012345678901234567890123456789012345678901234')
+        end
+        object lTotalItem: TRLLabel
+          Left = 306
+          Top = 12
+          Width = 44
+          Height = 12
+          Align = faRightBottom
+          Alignment = taRightJustify
+          Caption = '99.999,99'
+          Layout = tlBottom
+        end
+      end
+      object rlbDescItem: TRLBand
+        Left = 9
+        Top = 24
+        Width = 350
+        Height = 24
+        AutoSize = True
+        InsideMargins.LeftMargin = 3.000000000000000000
+        BeforePrint = rlbDescItemBeforePrint
+        object rlpDescItemTit: TRLPanel
+          Left = 14
+          Top = 0
+          Width = 282
+          Height = 24
+          Align = faClientTop
+          AutoExpand = True
+          AutoSize = True
+          object lTitDesconto: TRLLabel
+            Left = 0
+            Top = 0
+            Width = 282
+            Height = 12
+            Align = faTop
+            Caption = 'Desconto'
+          end
+          object lTitDescValLiq: TRLLabel
+            Left = 0
+            Top = 12
+            Width = 282
+            Height = 12
+            Align = faTop
+            Caption = 'Valor L'#237'quido'
+          end
+        end
+        object rlpDescItemVal: TRLPanel
+          Left = 296
+          Top = 0
+          Width = 54
+          Height = 24
+          Align = faRightTop
+          AutoExpand = True
+          AutoSize = True
+          object lDesconto: TRLLabel
+            Left = 0
+            Top = 0
+            Width = 54
+            Height = 12
+            Align = faTop
+            Alignment = taRightJustify
+            Caption = '99.999,99'
+          end
+          object lDescValLiq: TRLLabel
+            Left = 0
+            Top = 12
+            Width = 54
+            Height = 12
+            Align = faTop
+            Alignment = taRightJustify
+            Caption = '99.999,99'
+          end
+        end
+      end
+      object rlbFreteItem: TRLBand
+        Left = 9
+        Top = 48
+        Width = 350
+        Height = 24
+        AutoSize = True
+        InsideMargins.LeftMargin = 3.000000000000000000
+        BeforePrint = rlbFreteItemBeforePrint
+        object rlpFreteItemTit: TRLPanel
+          Left = 14
+          Top = 0
+          Width = 272
+          Height = 24
+          Align = faClientTop
+          AutoExpand = True
+          AutoSize = True
+          object lTitFreteItem: TRLLabel
+            Left = 0
+            Top = 0
+            Width = 272
+            Height = 12
+            Align = faTop
+            Caption = 'Frete'
+          end
+          object lTitFreteItemValLiq: TRLLabel
+            Left = 0
+            Top = 12
+            Width = 272
+            Height = 12
+            Align = faTop
+            Caption = 'Valor L'#237'quido'
+          end
+        end
+        object rlpFreteItemVal: TRLPanel
+          Left = 286
+          Top = 0
+          Width = 64
+          Height = 24
+          Align = faRightTop
+          AutoExpand = True
+          AutoSize = True
+          object lFreteItem: TRLLabel
+            Left = 0
+            Top = 0
+            Width = 64
+            Height = 12
+            Align = faTop
+            Alignment = taRightJustify
+            Caption = '99.999,99'
+          end
+          object lFreteItemValLiq: TRLLabel
+            Left = 0
+            Top = 12
+            Width = 64
+            Height = 12
+            Align = faTop
+            Alignment = taRightJustify
+            Caption = '99.999,99'
+          end
+        end
+      end
+      object rlbOutroItem: TRLBand
+        Left = 9
+        Top = 72
+        Width = 350
+        Height = 24
+        AutoSize = True
+        InsideMargins.LeftMargin = 3.000000000000000000
+        BeforePrint = rlbOutroItemBeforePrint
+        object rlpAcresItemTit: TRLPanel
+          Left = 14
+          Top = 0
+          Width = 272
+          Height = 24
+          Align = faClientTop
+          AutoExpand = True
+          AutoSize = True
+          object lTitAcrescimo: TRLLabel
+            Left = 0
+            Top = 0
+            Width = 272
+            Height = 12
+            Align = faTop
+            Caption = 'Acr'#233'scimo'
+          end
+          object lTitOutroValLiq: TRLLabel
+            Left = 0
+            Top = 12
+            Width = 272
+            Height = 12
+            Align = faTop
+            Caption = 'Valor L'#237'quido'
+          end
+        end
+        object rlpAcresItemVal: TRLPanel
+          Left = 286
+          Top = 0
+          Width = 64
+          Height = 24
+          Align = faRightTop
+          AutoExpand = True
+          AutoSize = True
+          object lOutro: TRLLabel
+            Left = 0
+            Top = 0
+            Width = 64
+            Height = 12
+            Align = faTop
+            Alignment = taRightJustify
+            Caption = '99.999,99'
+          end
+          object lOutroValLiq: TRLLabel
+            Left = 0
+            Top = 12
+            Width = 64
+            Height = 12
+            Align = faTop
+            Alignment = taRightJustify
+            Caption = '99.999,99'
+          end
+        end
+      end
+      object rlbGap: TRLBand
+        Left = 9
+        Top = 96
+        Width = 350
+        Height = 2
+        BandType = btSummary
+        BeforePrint = rlbGapBeforePrint
+      end
+    end
+    object rlsbPagamentos: TRLSubDetail
+      Left = 5
+      Top = 217
+      Width = 368
+      Height = 143
+      Margins.LeftMargin = 2.000000000000000000
+      Margins.RightMargin = 2.000000000000000000
+      OnDataRecord = rlsbPagamentosDataRecord
+      object rlbTotal: TRLBand
+        Left = 9
+        Top = 0
+        Width = 350
+        Height = 24
+        BandType = btHeader
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clBlack
+        Font.Height = -13
+        Font.Name = 'Arial'
+        Font.Style = [fsBold]
+        ParentFont = False
+        BeforePrint = rlbTotalBeforePrint
+        object rlpTotalVal: TRLPanel
+          Left = 286
+          Top = 0
+          Width = 64
+          Height = 23
+          Align = faRightTop
+          AutoExpand = True
+          AutoSize = True
+          object lQtdTotalItensVal: TRLLabel
+            Left = 0
+            Top = 0
+            Width = 64
+            Height = 12
+            Align = faTop
+            Alignment = taRightJustify
+            Caption = '99.999'
+            Font.Charset = DEFAULT_CHARSET
+            Font.Color = clBlack
+            Font.Height = -9
+            Font.Name = 'Arial'
+            Font.Style = [fsBold]
+            ParentFont = False
+          end
+          object lTotal: TRLLabel
+            Left = 0
+            Top = 12
+            Width = 64
+            Height = 11
+            Align = faTop
+            Alignment = taRightJustify
+            Caption = '99.999,99'
+            Font.Charset = DEFAULT_CHARSET
+            Font.Color = clBlack
+            Font.Height = -9
+            Font.Name = 'Arial'
+            Font.Style = [fsBold]
+            ParentFont = False
+          end
+        end
+        object rlpTotTit: TRLPanel
+          Left = 0
+          Top = 0
+          Width = 286
+          Height = 24
+          Align = faClientTop
+          AutoExpand = True
+          AutoSize = True
+          object lQtdItens: TRLLabel
+            Left = 0
+            Top = 0
+            Width = 286
+            Height = 12
+            Align = faTop
+            Caption = 'QTD. TOTAL DE ITENS'
+            Font.Charset = DEFAULT_CHARSET
+            Font.Color = clBlack
+            Font.Height = -9
+            Font.Name = 'Arial'
+            Font.Style = [fsBold]
+            ParentFont = False
+          end
+          object lTitTotal: TRLLabel
+            Left = 0
+            Top = 12
+            Width = 286
+            Height = 12
+            Align = faTop
+            Caption = 'VALOR TOTAL R$'
+            Font.Charset = DEFAULT_CHARSET
+            Font.Color = clBlack
+            Font.Height = -9
+            Font.Name = 'Arial'
+            Font.Style = [fsBold]
+            ParentFont = False
+          end
+        end
+      end
+      object rlbTotalDesconto: TRLBand
+        Left = 9
+        Top = 24
+        Width = 350
+        Height = 12
+        AutoSize = True
+        BandType = btHeader
+        BeforePrint = rlbTotalDescontoBeforePrint
+        object lTitTotalDesconto: TRLLabel
+          Left = 0
+          Top = 0
+          Width = 306
+          Height = 12
+          Align = faClientTop
+          Caption = 'Descontos R$'
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -9
+          Font.Name = 'Arial'
+          Font.Style = []
+          ParentFont = False
+        end
+        object lTotalDesconto: TRLLabel
+          Left = 306
+          Top = 0
+          Width = 44
+          Height = 11
+          Align = faRightTop
+          Alignment = taRightJustify
+          Caption = '99.999,99'
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -9
+          Font.Name = 'Arial'
+          Font.Style = [fsBold]
+          ParentFont = False
+        end
+      end
+      object rlbTotalFrete: TRLBand
+        Left = 9
+        Top = 36
+        Width = 350
+        Height = 12
+        AutoSize = True
+        BandType = btHeader
+        BeforePrint = rlbTotalFreteBeforePrint
+        object lTitTotalFrete: TRLLabel
+          Left = 0
+          Top = 0
+          Width = 306
+          Height = 12
+          Align = faClientTop
+          Caption = 'Frete R$'
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -9
+          Font.Name = 'Arial'
+          Font.Style = []
+          ParentFont = False
+        end
+        object lTotalFrete: TRLLabel
+          Left = 306
+          Top = 0
+          Width = 44
+          Height = 11
+          Align = faRightTop
+          Alignment = taRightJustify
+          Caption = '99.999,99'
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -9
+          Font.Name = 'Arial'
+          Font.Style = [fsBold]
+          ParentFont = False
+        end
+      end
+      object rlbTotalAcrescimo: TRLBand
+        Left = 9
+        Top = 48
+        Width = 350
+        Height = 12
+        AutoSize = True
+        BandType = btHeader
+        BeforePrint = rlbTotalAcrescimoBeforePrint
+        object lTitTotalAcrescimo: TRLLabel
+          Left = 0
+          Top = 0
+          Width = 306
+          Height = 12
+          Align = faClientTop
+          Caption = 'Acr'#233'scimos R$'
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -9
+          Font.Name = 'Arial'
+          Font.Style = []
+          ParentFont = False
+        end
+        object lTotalAcrescimo: TRLLabel
+          Left = 306
+          Top = 0
+          Width = 44
+          Height = 11
+          Align = faRightTop
+          Alignment = taRightJustify
+          Caption = '99.999,99'
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -9
+          Font.Name = 'Arial'
+          Font.Style = [fsBold]
+          ParentFont = False
+        end
+      end
+      object rlbTotalCBS: TRLBand
+        Left = 9
+        Top = 60
+        Width = 350
+        Height = 12
+        AutoSize = True
+        BandType = btHeader
+        BeforePrint = rlbTotalCBSBeforePrint
+        object lTitTotalCBS: TRLLabel
+          Left = 0
+          Top = 0
+          Width = 306
+          Height = 12
+          Align = faClientTop
+          Caption = '(+) CBS R$'
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -9
+          Font.Name = 'Arial'
+          Font.Style = []
+          ParentFont = False
+        end
+        object lTotalCBS: TRLLabel
+          Left = 306
+          Top = 0
+          Width = 44
+          Height = 11
+          Align = faRightTop
+          Alignment = taRightJustify
+          Caption = '99.999,99'
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -9
+          Font.Name = 'Arial'
+          Font.Style = [fsBold]
+          ParentFont = False
+        end
+      end
+      object rlbTotalIBS: TRLBand
+        Left = 9
+        Top = 72
+        Width = 350
+        Height = 12
+        AutoSize = True
+        BandType = btHeader
+        BeforePrint = rlbTotalIBSBeforePrint
+        object lTitTotalIBS: TRLLabel
+          Left = 0
+          Top = 0
+          Width = 306
+          Height = 12
+          Align = faClientTop
+          Caption = '(+) IBS R$'
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -9
+          Font.Name = 'Arial'
+          Font.Style = []
+          ParentFont = False
+        end
+        object lTotalIBS: TRLLabel
+          Left = 306
+          Top = 0
+          Width = 44
+          Height = 11
+          Align = faRightTop
+          Alignment = taRightJustify
+          Caption = '99.999,99'
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -9
+          Font.Name = 'Arial'
+          Font.Style = [fsBold]
+          ParentFont = False
+        end
+      end
+      object rlbTotalIS: TRLBand
+        Left = 9
+        Top = 84
+        Width = 350
+        Height = 12
+        AutoSize = True
+        BandType = btHeader
+        BeforePrint = rlbTotalISBeforePrint
+        object lTitTotalIS: TRLLabel
+          Left = 0
+          Top = 0
+          Width = 306
+          Height = 12
+          Align = faClientTop
+          Caption = '(+) IS R$'
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -9
+          Font.Name = 'Arial'
+          Font.Style = []
+          ParentFont = False
+        end
+        object lTotalIS: TRLLabel
+          Left = 306
+          Top = 0
+          Width = 44
+          Height = 11
+          Align = faRightTop
+          Alignment = taRightJustify
+          Caption = '99.999,99'
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -9
+          Font.Name = 'Arial'
+          Font.Style = [fsBold]
+          ParentFont = False
+        end
+      end
+      object rlbTotalAPagar: TRLBand
+        Left = 9
+        Top = 96
+        Width = 350
+        Height = 11
+        AutoSize = True
+        BandType = btHeader
+        BeforePrint = rlbTotalAPagarBeforePrint
+        object lTitTotalAPagar: TRLLabel
+          Left = 0
+          Top = 0
+          Width = 306
+          Height = 11
+          Align = faClientTop
+          Caption = 'VALOR A PAGAR R$'
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -9
+          Font.Name = 'Arial'
+          Font.Style = [fsBold]
+          ParentFont = False
+        end
+        object lTotalAPagar: TRLLabel
+          Left = 306
+          Top = 0
+          Width = 44
+          Height = 11
+          Align = faRightTop
+          Alignment = taRightJustify
+          Caption = '99.999,99'
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -9
+          Font.Name = 'Arial'
+          Font.Style = [fsBold]
+          ParentFont = False
+        end
+      end
+      object rlbPagamentoTitulo: TRLBand
+        Left = 9
+        Top = 107
+        Width = 350
+        Height = 12
+        AutoSize = True
+        BandType = btHeader
+        object lTitFormaPagto: TRLLabel
+          Left = 0
+          Top = 0
+          Width = 302
+          Height = 12
+          Align = faClientTop
+          Caption = 'FORMA DE PAGAMENTO'
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -9
+          Font.Name = 'Arial'
+          Font.Style = []
+          ParentFont = False
+        end
+        object lTitValorPago: TRLLabel
+          Left = 302
+          Top = 0
+          Width = 48
+          Height = 12
+          Align = faRightTop
+          Alignment = taRightJustify
+          Caption = 'Valor Pago'
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -9
+          Font.Name = 'Arial'
+          Font.Style = []
+          ParentFont = False
+        end
+      end
+      object rlbPagamento: TRLBand
+        Left = 9
+        Top = 119
+        Width = 350
+        Height = 12
+        AutoSize = True
+        BeforePrint = rlbPagamentoBeforePrint
+        object lMeioPagamento: TRLLabel
+          Left = 0
+          Top = 0
+          Width = 306
+          Height = 12
+          Align = faClientTop
+          Caption = 'Cart'#227'o de Cr'#233'dito'
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -9
+          Font.Name = 'Arial'
+          Font.Style = []
+          ParentFont = False
+        end
+        object lPagamento: TRLLabel
+          Left = 306
+          Top = 0
+          Width = 44
+          Height = 12
+          Align = faRightTop
+          Alignment = taRightJustify
+          Caption = '99.999,99'
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -9
+          Font.Name = 'Arial'
+          Font.Style = []
+          ParentFont = False
+        end
+      end
+      object rlbTroco: TRLBand
+        Left = 9
+        Top = 131
+        Width = 350
+        Height = 12
+        AutoSize = True
+        BandType = btFooter
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clBlack
+        Font.Height = -9
+        Font.Name = 'Arial'
+        Font.Style = []
+        ParentFont = False
+        BeforePrint = rlbTrocoBeforePrint
+        object lTitTroco: TRLLabel
+          Left = 0
+          Top = 0
+          Width = 306
+          Height = 12
+          Align = faClientTop
+          Caption = 'Troco R$'
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -9
+          Font.Name = 'Arial'
+          Font.Style = []
+          ParentFont = False
+        end
+        object lTroco: TRLLabel
+          Left = 306
+          Top = 0
+          Width = 44
+          Height = 12
+          Align = faRightTop
+          Alignment = taRightJustify
+          Caption = '99.999,99'
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -9
+          Font.Name = 'Arial'
+          Font.Style = []
+          ParentFont = False
+        end
+      end
+    end
+    object rlbsCabecalho: TRLSubDetail
+      Left = 5
+      Top = 9
+      Width = 368
+      Height = 104
+      Margins.LeftMargin = 2.000000000000000000
+      Margins.RightMargin = 2.000000000000000000
+      OnDataRecord = rlbsCabecalhoDataRecord
+      object rlbMsgDANFe: TRLBand
+        Left = 9
+        Top = 40
+        Width = 350
+        Height = 8
+        AutoSize = True
+        object lMsgDANFCe: TRLLabel
+          Left = 0
+          Top = 0
+          Width = 350
+          Height = 8
+          Align = faTop
+          Alignment = taCenter
+          Caption = 'DOCUMENTO AUXILIAR DA NOTA FISCAL DE CONSUMIDOR ELETR'#212'NICA'
+          Font.Charset = ANSI_CHARSET
+          Font.Color = clBlack
+          Font.Height = -7
+          Font.Name = 'Arial'
+          Font.Pitch = fpVariable
+          Font.Style = [fsBold]
+          Layout = tlCenter
+          ParentFont = False
+        end
+      end
+      object rlbDadosCliche: TRLBand
+        Left = 9
+        Top = 0
+        Width = 350
+        Height = 40
+        AutoSize = True
+        object pCliche: TRLPanel
+          Left = 0
+          Top = 0
+          Width = 350
+          Height = 40
+          Align = faClientTop
+          AutoExpand = True
+          AutoSize = True
+          object lEndereco: TRLMemo
+            Left = 0
+            Top = 28
+            Width = 350
+            Height = 12
+            Align = faTop
+            Alignment = taCenter
+            Behavior = [beSiteExpander]
+            Font.Charset = DEFAULT_CHARSET
+            Font.Color = clBlack
+            Font.Height = -9
+            Font.Name = 'Arial'
+            Font.Style = []
+            Lines.Strings = (
+              'Endere'#231'o')
+            ParentFont = False
+          end
+          object lNomeFantasia: TRLMemo
+            Left = 0
+            Top = 0
+            Width = 350
+            Height = 16
+            Align = faTop
+            Alignment = taCenter
+            Behavior = [beSiteExpander]
+            Font.Charset = DEFAULT_CHARSET
+            Font.Color = clBlack
+            Font.Height = -12
+            Font.Name = 'Arial'
+            Font.Style = [fsBold]
+            Layout = tlCenter
+            Lines.Strings = (
+              'Nome Fantasia')
+            ParentFont = False
+          end
+          object lRazaoSocial: TRLMemo
+            Left = 0
+            Top = 16
+            Width = 350
+            Height = 12
+            Align = faTop
+            Alignment = taCenter
+            Behavior = [beSiteExpander]
+            Font.Charset = DEFAULT_CHARSET
+            Font.Color = clBlack
+            Font.Height = -9
+            Font.Name = 'Arial'
+            Font.Style = []
+            Lines.Strings = (
+              'Raz'#227'o Social')
+            ParentFont = False
+          end
+        end
+        object pLogo: TRLPanel
+          Left = 0
+          Top = 38
+          Width = 64
+          Height = 2
+          Align = faLeftBottom
+          Alignment = taCenter
+          AutoExpand = True
+          AutoSize = True
+          Behavior = [beSiteExpander]
+          Layout = tlCenter
+          object imgLogo: TRLImage
+            Left = 0
+            Top = 1
+            Width = 64
+            Height = 1
+            Align = faClientBottom
+            AutoSize = True
+            Behavior = [beSiteExpander]
+            Center = True
+            Scaled = True
+            Transparent = False
+          end
+        end
+      end
+      object rlbLegenda: TRLBand
+        Left = 9
+        Top = 70
+        Width = 350
+        Height = 12
+        AutoSize = True
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clBlack
+        Font.Height = -9
+        Font.Name = 'Arial'
+        Font.Style = [fsBold]
+        ParentFont = False
+        BeforePrint = rlbLegendaBeforePrint
+        object lLegendaItens: TRLLabel
+          Left = 0
+          Top = 0
+          Width = 350
+          Height = 12
+          Align = faClientBottom
+          Alignment = taRightJustify
+          AutoSize = False
+          Caption = '  #|C'#243'digo|Descri'#231#227'o|Qtde|Un|Valor unit.|Valor total'
+          Layout = tlBottom
+        end
+      end
+      object rlbMsgContingencia: TRLBand
+        Left = 9
+        Top = 48
+        Width = 350
+        Height = 22
+        AutoSize = True
+        Color = clSilver
+        ParentColor = False
+        Transparent = False
+        BeforePrint = rlbMsgContingenciaBeforePrint
+        object lMsgContingencia: TRLMemo
+          Left = 0
+          Top = 0
+          Width = 350
+          Height = 22
+          Align = faTop
+          Alignment = taCenter
+          Behavior = [beSiteExpander]
+          Font.Charset = ANSI_CHARSET
+          Font.Color = clBlack
+          Font.Height = -9
+          Font.Name = 'Arial'
+          Font.Pitch = fpVariable
+          Font.Style = [fsBold]
+          Layout = tlCenter
+          Lines.Strings = (
+            'EMITIDA EM CONTING'#202'NCIA'
+            'Pendente de autoriza'#231#227'o')
+          ParentFont = False
+          Transparent = False
+        end
+      end
+    end
+    object rlbChaveDeAcesso: TRLBand
+      Left = 5
+      Top = 360
+      Width = 368
+      Height = 39
+      Margins.LeftMargin = 1.000000000000000000
+      Margins.RightMargin = 1.000000000000000000
+      AutoSize = True
+      BandType = btSummary
+      InsideMargins.LeftMargin = 1.000000000000000000
+      InsideMargins.RightMargin = 1.000000000000000000
+      BeforePrint = rlbChaveDeAcessoBeforePrint
+      object lTitConsulteChave: TRLMemo
+        Left = 10
+        Top = 0
+        Width = 348
+        Height = 11
+        Align = faTop
+        Alignment = taCenter
+        Behavior = [beSiteExpander]
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clBlack
+        Font.Height = -9
+        Font.Name = 'Arial'
+        Font.Style = [fsBold]
+        Lines.Strings = (
+          'Consulte pela Chave de Acesso em')
+        ParentFont = False
+      end
+      object lURLConsulta: TRLMemo
+        Left = 10
+        Top = 11
+        Width = 348
+        Height = 16
+        Align = faTop
+        Alignment = taCenter
+        Behavior = [beSiteExpander]
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clBlack
+        Font.Height = -13
+        Font.Name = 'Arial'
+        Font.Style = []
+        Lines.Strings = (
+          'URL CONSULTA')
+        ParentFont = False
+      end
+      object lChaveDeAcesso: TRLMemo
+        Left = 10
+        Top = 27
+        Width = 348
+        Height = 12
+        Align = faTop
+        Alignment = taCenter
+        Behavior = [beSiteExpander]
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clBlack
+        Font.Height = -9
+        Font.Name = 'Arial'
+        Font.Style = []
+        Lines.Strings = (
+          '9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999')
+        ParentFont = False
+      end
+    end
+    object rlbConsumidor: TRLBand
+      Left = 5
+      Top = 399
+      Width = 368
+      Height = 81
+      Margins.LeftMargin = 1.000000000000000000
+      Margins.RightMargin = 1.000000000000000000
+      AutoSize = True
+      BandType = btSummary
+      InsideMargins.LeftMargin = 1.000000000000000000
+      InsideMargins.RightMargin = 1.000000000000000000
+      BeforePrint = rlbChaveDeAcessoBeforePrint
+      object lProtocolo: TRLLabel
+        Left = 10
+        Top = 46
+        Width = 348
+        Height = 12
+        Align = faTop
+        Alignment = taCenter
+        Caption = 'Protocolo de Autoriza'#231#227'o: 999999999999999 '
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clBlack
+        Font.Height = -9
+        Font.Name = 'Arial'
+        Font.Style = []
+        Layout = tlBottom
+        ParentFont = False
+      end
+      object lNumeroSerie: TRLLabel
+        Left = 10
+        Top = 35
+        Width = 348
+        Height = 11
+        Align = faTop
+        Alignment = taCenter
+        Caption = 'N'#250'mero 999999999 S'#233'rie 999'
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clBlack
+        Font.Height = -9
+        Font.Name = 'Arial'
+        Font.Style = [fsBold]
+        ParentFont = False
+      end
+      object lDataAutorizacao: TRLLabel
+        Left = 10
+        Top = 58
+        Width = 348
+        Height = 12
+        Align = faTop
+        Alignment = taCenter
+        Caption = 'Data de Autoriza'#231'ao DD/MM/AAAA HH:MM:SS'
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clBlack
+        Font.Height = -9
+        Font.Name = 'Arial'
+        Font.Style = []
+        Layout = tlBottom
+        ParentFont = False
+      end
+      object lConsumidor: TRLMemo
+        Left = 10
+        Top = 0
+        Width = 348
+        Height = 11
+        Align = faTop
+        Alignment = taCenter
+        Behavior = [beSiteExpander]
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clBlack
+        Font.Height = -9
+        Font.Name = 'Arial'
+        Font.Style = [fsBold]
+        Lines.Strings = (
+          'CNPJ/CPF/ID Estrangeiro - CCCCCCCCCCCCCCCCCCCC')
+        ParentFont = False
+        Transparent = False
+      end
+      object lEnderecoConsumidor: TRLMemo
+        Left = 10
+        Top = 23
+        Width = 348
+        Height = 12
+        Align = faTop
+        Alignment = taCenter
+        Behavior = [beSiteExpander]
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clBlack
+        Font.Height = -9
+        Font.Name = 'Arial'
+        Font.Style = []
+        Lines.Strings = (
+          'Endere'#231'o Consumidor (Logradouro, n'#186', bairro, Munic'#237#173'pio)')
+        ParentFont = False
+      end
+      object lNomeConsumidor: TRLMemo
+        Left = 10
+        Top = 11
+        Width = 348
+        Height = 12
+        Align = faTop
+        Alignment = taCenter
+        Behavior = [beSiteExpander]
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clBlack
+        Font.Height = -9
+        Font.Name = 'Arial'
+        Font.Style = []
+        Lines.Strings = (
+          'Nome do Consumidor')
+        ParentFont = False
+      end
+      object lContingencia: TRLMemo
+        Left = 10
+        Top = 70
+        Width = 348
+        Height = 11
+        Align = faTop
+        Alignment = taCenter
+        Behavior = [beSiteExpander]
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clBlack
+        Font.Height = -9
+        Font.Name = 'Arial'
+        Font.Style = [fsBold]
+        ParentFont = False
+      end
+    end
+    object rlbMensagemFiscal: TRLBand
+      Left = 5
+      Top = 480
+      Width = 368
+      Height = 23
+      Margins.LeftMargin = 2.000000000000000000
+      Margins.RightMargin = 2.000000000000000000
+      AutoSize = True
+      BandType = btSummary
+      BeforePrint = rlbChaveDeAcessoBeforePrint
+      object lCancelada: TRLLabel
+        Left = 9
+        Top = 0
+        Width = 350
+        Height = 11
+        Align = faTop
+        Alignment = taCenter
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clBlack
+        Font.Height = -9
+        Font.Name = 'Arial'
+        Font.Style = [fsBold]
+        ParentFont = False
+      end
+      object lMensagemFiscal: TRLMemo
+        Left = 9
+        Top = 11
+        Width = 350
+        Height = 12
+        Align = faTop
+        Alignment = taCenter
+        Behavior = [beSiteExpander]
+      end
+    end
+    object rlbRodape: TRLBand
+      Left = 5
+      Top = 760
+      Width = 368
+      Height = 72
+      Margins.LeftMargin = 2.000000000000000000
+      Margins.RightMargin = 2.000000000000000000
+      AutoSize = True
+      BandType = btSummary
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clBlack
+      Font.Height = -9
+      Font.Name = 'Arial'
+      Font.Style = []
+      ParentFont = False
+      BeforePrint = rlbRodapeBeforePrint
+      object pGap6: TRLPanel
+        Left = 9
+        Top = 0
+        Width = 350
+        Height = 34
+        Align = faTop
+        AutoExpand = True
+        AutoSize = True
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clBlack
+        Font.Height = -9
+        Font.Name = 'Arial'
+        Font.Style = []
+        ParentFont = False
+        object lSistema: TRLLabel
+          Left = 0
+          Top = 24
+          Width = 350
+          Height = 10
+          Align = faTop
+          Alignment = taRightJustify
+          Caption = 'Projeto ACBr  '
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -8
+          Font.Name = 'Arial'
+          Font.Style = [fsBold, fsItalic]
+          Layout = tlBottom
+          ParentFont = False
+          BeforePrint = lSistemaBeforePrint
+        end
+        object lObservacoes: TRLMemo
+          Left = 0
+          Top = 0
+          Width = 350
+          Height = 12
+          Align = faTop
+          Alignment = taCenter
+          Behavior = [beSiteExpander]
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -9
+          Font.Name = 'Arial'
+          Font.Style = []
+          ParentFont = False
+        end
+        object lTitLei12741: TRLMemo
+          Left = 0
+          Top = 12
+          Width = 350
+          Height = 12
+          Align = faTop
+          Alignment = taCenter
+          Behavior = [beSiteExpander]
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -9
+          Font.Name = 'Arial'
+          Font.Style = []
+          Lines.Strings = (
+            'Tributos Incidentes Lei Federal 12.741/12 - Total R$')
+          ParentFont = False
+        end
+      end
+      object pGapEspacofinalVenda: TRLPanel
+        Left = 9
+        Top = 34
+        Width = 350
+        Height = 38
+        Align = faTop
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clBlack
+        Font.Height = -9
+        Font.Name = 'Arial'
+        Font.Style = []
+        ParentFont = False
+      end
+    end
+    object rlbQRLateral: TRLBand
+      Left = 5
+      Top = 640
+      Width = 368
+      Height = 120
+      Margins.LeftMargin = 1.000000000000000000
+      Margins.RightMargin = 1.000000000000000000
+      AutoSize = True
+      BandType = btSummary
+      Computable = False
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clBlack
+      Font.Height = -9
+      Font.Name = 'Arial'
+      Font.Style = []
+      InsideMargins.RightMargin = 1.000000000000000000
+      ParentFont = False
+      BeforePrint = rlbQRLateralBeforePrint
+      object rlpDadosQRCodeLateral: TRLPanel
+        Left = 149
+        Top = 0
+        Width = 209
+        Height = 120
+        Align = faClient
+        AutoExpand = True
+        AutoSize = True
+        object lConsumidor1: TRLMemo
+          Left = 0
+          Top = 0
+          Width = 209
+          Height = 20
+          Align = faTop
+          Alignment = taCenter
+          Behavior = [beSiteExpander]
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -8
+          Font.Name = 'Arial'
+          Font.Style = [fsBold]
+          Lines.Strings = (
+            'CNPJ/CPF/ID Estrangeiro - CCCCCCCCCCCCCCCCCCCC')
+          ParentFont = False
+          Transparent = False
+        end
+        object lNomeConsumidor1: TRLMemo
+          Left = 0
+          Top = 20
+          Width = 209
+          Height = 10
+          Align = faTop
+          Alignment = taCenter
+          Behavior = [beSiteExpander]
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -8
+          Font.Name = 'Arial'
+          Font.Style = [fsBold]
+          Lines.Strings = (
+            'Nome do Consumidor')
+          ParentFont = False
+        end
+        object lEnderecoConsumidor1: TRLMemo
+          Left = 0
+          Top = 30
+          Width = 209
+          Height = 20
+          Align = faTop
+          Alignment = taCenter
+          Behavior = [beSiteExpander]
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -8
+          Font.Name = 'Arial'
+          Font.Style = []
+          Lines.Strings = (
+            'Endere'#231'o Consumidor (Logradouro, n'#186', bairro, Munic'#237#173'pio)')
+          ParentFont = False
+        end
+        object lNumeroSerie1: TRLMemo
+          Left = 0
+          Top = 50
+          Width = 209
+          Height = 10
+          Align = faTop
+          Alignment = taCenter
+          Behavior = [beSiteExpander]
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -8
+          Font.Name = 'Arial'
+          Font.Style = [fsBold]
+          Lines.Strings = (
+            'Numero NFC-e')
+          ParentFont = False
+        end
+        object lProtocolo1: TRLMemo
+          Left = 0
+          Top = 60
+          Width = 209
+          Height = 10
+          Align = faTop
+          Alignment = taCenter
+          Behavior = [beSiteExpander]
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -8
+          Font.Name = 'Arial'
+          Font.Style = [fsBold]
+          Layout = tlBottom
+          ParentFont = False
+        end
+        object lDataAutorizacao1: TRLMemo
+          Left = 0
+          Top = 70
+          Width = 209
+          Height = 10
+          Align = faTop
+          Alignment = taCenter
+          Behavior = [beSiteExpander]
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -8
+          Font.Name = 'Arial'
+          Font.Style = [fsBold]
+          Layout = tlBottom
+          ParentFont = False
+        end
+        object lMensagemFiscal1: TRLMemo
+          Left = 0
+          Top = 90
+          Width = 209
+          Height = 10
+          Align = faTop
+          Alignment = taCenter
+          Behavior = [beSiteExpander]
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -8
+          Font.Name = 'Arial'
+          Font.Style = []
+          ParentFont = False
+        end
+        object lContingencia1: TRLMemo
+          Left = 0
+          Top = 80
+          Width = 209
+          Height = 10
+          Align = faTop
+          Alignment = taCenter
+          Behavior = [beSiteExpander]
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -8
+          Font.Name = 'Arial'
+          Font.Style = [fsBold]
+          Lines.Strings = (
+            'Emitida em Conting'#234'ncia')
+          ParentFont = False
+        end
+      end
+      object rlpImgQRCodeLateral: TRLPanel
+        Left = 5
+        Top = 0
+        Width = 144
+        Height = 120
+        Align = faLeft
+        object imgQRCodeLateral: TRLImage
+          Left = 0
+          Top = 0
+          Width = 144
+          Height = 120
+          Align = faCenter
+          Center = True
+          Scaled = True
+        end
+      end
+    end
+  end
+  object rlCancelamento: TRLReport
+    Left = 473
+    Top = 4
+    Width = 350
+    Height = 1890
+    Margins.LeftMargin = 1.000000000000000000
+    Margins.TopMargin = 2.000000000000000000
+    Margins.RightMargin = 1.000000000000000000
+    Margins.BottomMargin = 0.000000000000000000
+    AllowedBands = [btHeader, btDetail, btSummary, btFooter]
+    Font.Charset = DEFAULT_CHARSET
+    Font.Color = clBlack
+    Font.Height = -9
+    Font.Name = 'Arial'
+    Font.Style = []
+    InsideMargins.LeftMargin = 1.000000000000000000
+    InsideMargins.RightMargin = 1.000000000000000000
+    PageSetup.PaperSize = fpCustom
+    PageSetup.PaperWidth = 74.000000000000000000
+    PageSetup.PaperHeight = 400.000000000000000000
+    PrintDialog = False
+    ShowProgress = False
+    BeforePrint = rlCancelamentoBeforePrint
+    OnDataRecord = rlVendaDataRecord
+    object rlbRodapeCanc: TRLBand
+      Left = 10
+      Top = 358
+      Width = 330
+      Height = 222
+      AutoSize = True
+      BandType = btSummary
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clBlack
+      Font.Height = -9
+      Font.Name = 'Arial'
+      Font.Style = []
+      InsideMargins.LeftMargin = 1.000000000000000000
+      InsideMargins.RightMargin = 1.000000000000000000
+      ParentFont = False
+      object RLDraw9: TRLDraw
+        Left = 5
+        Top = 0
+        Width = 320
+        Height = 8
+        Align = faTop
+        DrawKind = dkLine
+        Pen.Width = 2
+      end
+      object lConsultaQRCodeCanc: TRLLabel
+        Left = 5
+        Top = 8
+        Width = 320
+        Height = 12
+        Align = faTop
+        Alignment = taCenter
+        Caption = 'Consulta via leitor de QR Code'
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clBlack
+        Font.Height = -9
+        Font.Name = 'Arial'
+        Font.Style = []
+        Layout = tlBottom
+        ParentFont = False
+      end
+      object imgQRCodeCanc: TRLImage
+        Left = 5
+        Top = 20
+        Width = 320
+        Height = 137
+        Align = faTop
+        Center = True
+        Scaled = True
+      end
+      object RLPanel1: TRLPanel
+        Left = 5
+        Top = 167
+        Width = 320
+        Height = 17
+        Align = faTop
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clBlack
+        Font.Height = -9
+        Font.Name = 'Arial'
+        Font.Style = []
+        ParentFont = False
+        object lSistemaCanc: TRLLabel
+          Left = 0
+          Top = 0
+          Width = 320
+          Height = 10
+          Align = faTop
+          Alignment = taRightJustify
+          Caption = 'Projeto ACBr'
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -8
+          Font.Name = 'Arial'
+          Font.Style = [fsBold, fsItalic]
+          Layout = tlBottom
+          ParentFont = False
+          BeforePrint = lSistemaBeforePrint
+        end
+      end
+      object lProtocoloCanc: TRLLabel
+        Left = 5
+        Top = 157
+        Width = 320
+        Height = 10
+        Align = faTop
+        Alignment = taCenter
+        Caption = 'Protocolo de Autoriza'#231#227'o: 999999999999999 DD/MM/AAAA HH:MM:SS'
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clBlack
+        Font.Height = -8
+        Font.Name = 'Arial'
+        Font.Style = [fsBold]
+        Layout = tlBottom
+        ParentFont = False
+      end
+      object pGapEspacofinalCancelamento: TRLPanel
+        Left = 5
+        Top = 184
+        Width = 320
+        Height = 38
+        Align = faTop
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clBlack
+        Font.Height = -9
+        Font.Name = 'Arial'
+        Font.Style = []
+        ParentFont = False
+      end
+    end
+    object RLSubDetail3: TRLSubDetail
+      Left = 10
+      Top = 9
+      Width = 330
+      Height = 154
+      InsideMargins.LeftMargin = 1.000000000000000000
+      InsideMargins.RightMargin = 1.000000000000000000
+      OnDataRecord = rlbsCabecalhoDataRecord
+      object RLBand10: TRLBand
+        Left = 5
+        Top = 63
+        Width = 320
+        Height = 42
+        AutoSize = True
+        object RLLabel26: TRLLabel
+          Left = 0
+          Top = 0
+          Width = 320
+          Height = 14
+          Align = faTop
+          Alignment = taCenter
+          Caption = 'DANFE NFC-e - Documento Auxiliar'
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -11
+          Font.Name = 'Arial'
+          Font.Style = [fsBold]
+          Layout = tlCenter
+          ParentFont = False
+        end
+        object RLLabel27: TRLLabel
+          Left = 0
+          Top = 28
+          Width = 320
+          Height = 14
+          Align = faTop
+          Alignment = taCenter
+          Caption = 'DOCUMENTO CANCELADO'
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -11
+          Font.Name = 'Arial'
+          Font.Style = [fsBold]
+          Layout = tlCenter
+          ParentFont = False
+        end
+        object RLLabel28: TRLLabel
+          Left = 0
+          Top = 14
+          Width = 320
+          Height = 14
+          Align = faTop
+          Alignment = taCenter
+          Caption = 'da Nota Fiscal Eletr'#244'nica para Consumidor Final'
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -11
+          Font.Name = 'Arial'
+          Font.Style = [fsBold]
+          Layout = tlCenter
+          ParentFont = False
+        end
+      end
+      object RLBand11: TRLBand
+        Left = 5
+        Top = 0
+        Width = 320
+        Height = 63
+        AutoSize = True
+        object RLPanel3: TRLPanel
+          Left = 0
+          Top = 0
+          Width = 320
+          Height = 63
+          Align = faTop
+          AutoExpand = True
+          AutoSize = True
+          object lEmitCNPJ_IE_IM_Camc: TRLLabel
+            Left = 0
+            Top = 31
+            Width = 320
+            Height = 12
+            Align = faTop
+            Alignment = taCenter
+            Caption = 
+              'CNPJ: 22.222.222/22222-22  IE:223.233.344.233 IM:2323.222.333.23' +
+              '3'
+            Font.Charset = DEFAULT_CHARSET
+            Font.Color = clBlack
+            Font.Height = -9
+            Font.Name = 'Arial'
+            Font.Style = []
+            Layout = tlBottom
+            ParentFont = False
+          end
+          object lEnderecoCanc: TRLMemo
+            Left = 0
+            Top = 43
+            Width = 320
+            Height = 12
+            Align = faTop
+            Alignment = taCenter
+            Behavior = [beSiteExpander]
+            Font.Charset = DEFAULT_CHARSET
+            Font.Color = clBlack
+            Font.Height = -9
+            Font.Name = 'Arial'
+            Font.Style = []
+            Lines.Strings = (
+              'Endere'#231'o')
+            ParentFont = False
+          end
+          object RLDraw14: TRLDraw
+            Left = 0
+            Top = 55
+            Width = 320
+            Height = 8
+            Align = faTop
+            DrawKind = dkLine
+            Pen.Width = 2
+          end
+          object RLImage2: TRLImage
+            Left = 0
+            Top = 0
+            Width = 320
+            Height = 1
+            Align = faTop
+            AutoSize = True
+            Center = True
+            Scaled = True
+            Transparent = False
+          end
+          object lNomeFantasiaCanc: TRLMemo
+            Left = 0
+            Top = 1
+            Width = 320
+            Height = 18
+            Align = faTop
+            Alignment = taCenter
+            Behavior = [beSiteExpander]
+            Font.Charset = DEFAULT_CHARSET
+            Font.Color = clBlack
+            Font.Height = -15
+            Font.Name = 'Arial'
+            Font.Style = [fsBold]
+            Layout = tlCenter
+            Lines.Strings = (
+              'Nome Fantasia')
+            ParentFont = False
+          end
+          object lRazaoSocialCanc: TRLMemo
+            Left = 0
+            Top = 19
+            Width = 320
+            Height = 12
+            Align = faTop
+            Alignment = taCenter
+            Behavior = [beSiteExpander]
+            Font.Charset = DEFAULT_CHARSET
+            Font.Color = clBlack
+            Font.Height = -9
+            Font.Name = 'Arial'
+            Font.Style = []
+            Lines.Strings = (
+              'Raz'#227'o Social')
+            ParentFont = False
+          end
+        end
+      end
+      object RLBand12: TRLBand
+        Left = 5
+        Top = 105
+        Width = 320
+        Height = 8
+        AutoSize = True
+        BeforePrint = rlbLegendaBeforePrint
+        object RLDraw15: TRLDraw
+          Left = 0
+          Top = 0
+          Width = 320
+          Height = 8
+          Align = faTop
+          DrawKind = dkLine
+          Pen.Width = 2
+        end
+      end
+    end
+    object rlbConsumidorCanc: TRLBand
+      Left = 10
+      Top = 193
+      Width = 330
+      Height = 55
+      AutoSize = True
+      BandType = btSummary
+      InsideMargins.LeftMargin = 1.000000000000000000
+      InsideMargins.RightMargin = 1.000000000000000000
+      BeforePrint = rlbConsumidorCancBeforePrint
+      object RLDraw17: TRLDraw
+        Left = 5
+        Top = 0
+        Width = 320
+        Height = 8
+        Align = faTop
+        DrawKind = dkLine
+        Pen.Width = 2
+      end
+      object lTitConsumidorCanc: TRLLabel
+        Left = 5
+        Top = 8
+        Width = 320
+        Height = 11
+        Align = faTop
+        Alignment = taCenter
+        Caption = 'CONSUMIDOR'
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clBlack
+        Font.Height = -9
+        Font.Name = 'Arial'
+        Font.Style = [fsBold]
+        ParentFont = False
+      end
+      object lEnderecoConsumidorCanc: TRLMemo
+        Left = 5
+        Top = 43
+        Width = 320
+        Height = 12
+        Align = faTop
+        Alignment = taCenter
+        Behavior = [beSiteExpander]
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clBlack
+        Font.Height = -9
+        Font.Name = 'Arial'
+        Font.Style = []
+        Lines.Strings = (
+          'Endere'#231'o Consumidor (Logradouro, n'#186', bairro, Munic'#237#173'pio)')
+        ParentFont = False
+      end
+      object lCPF_CNPJ_ID_Canc: TRLMemo
+        Left = 5
+        Top = 19
+        Width = 320
+        Height = 24
+        Align = faTop
+        Alignment = taCenter
+        Behavior = [beSiteExpander]
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clBlack
+        Font.Height = -9
+        Font.Name = 'Arial'
+        Font.Style = []
+        Lines.Strings = (
+          
+            'CNPJ/CPF/ID Estrangeiro - CCCCCCCCCCCCCCCCCCCC NOME DO CONSUMIDO' +
+            'R')
+        ParentFont = False
+      end
+    end
+    object rlbMensagemFiscalCanc: TRLBand
+      Left = 10
+      Top = 248
+      Width = 330
+      Height = 110
+      AutoSize = True
+      BandType = btSummary
+      InsideMargins.LeftMargin = 1.000000000000000000
+      InsideMargins.RightMargin = 1.000000000000000000
+      BeforePrint = rlbMensagemFiscalCancBeforePrint
+      object RLDraw18: TRLDraw
+        Left = 5
+        Top = 0
+        Width = 320
+        Height = 8
+        Align = faTop
+        DrawKind = dkLine
+        Pen.Width = 2
+      end
+      object lMensagemFiscalCanc: TRLLabel
+        Left = 5
+        Top = 8
+        Width = 320
+        Height = 10
+        Align = faTop
+        Alignment = taCenter
+        Caption = #195#129'REA DE MENSAGEM FISCAL'
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clBlack
+        Font.Height = -8
+        Font.Name = 'Arial'
+        Font.Style = [fsBold]
+        ParentFont = False
+      end
+      object lChaveDeAcessoCanc: TRLLabel
+        Left = 5
+        Top = 74
+        Width = 320
+        Height = 12
+        Align = faTop
+        Alignment = taCenter
+        Caption = '9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999'
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clBlack
+        Font.Height = -9
+        Font.Name = 'Arial'
+        Font.Style = []
+        ParentFont = False
+      end
+      object lTitChaveAcessoCanc: TRLLabel
+        Left = 5
+        Top = 62
+        Width = 320
+        Height = 12
+        Align = faTop
+        Alignment = taCenter
+        Caption = 'CHAVE DE ACESSO'
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clBlack
+        Font.Height = -9
+        Font.Name = 'Arial'
+        Font.Style = []
+        ParentFont = False
+      end
+      object lNumeroSerieCanc: TRLLabel
+        Left = 5
+        Top = 18
+        Width = 320
+        Height = 12
+        Align = faTop
+        Alignment = taCenter
+        Caption = 'N'#250'mero 999999999 S'#233'rie 999'
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clBlack
+        Font.Height = -9
+        Font.Name = 'Arial'
+        Font.Style = []
+        ParentFont = False
+      end
+      object lTitConsulteChaveCanc: TRLMemo
+        Left = 5
+        Top = 50
+        Width = 320
+        Height = 12
+        Align = faTop
+        Alignment = taCenter
+        Behavior = [beSiteExpander]
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clBlack
+        Font.Height = -9
+        Font.Name = 'Arial'
+        Font.Style = []
+        Lines.Strings = (
+          'Consulte pela Chave de Acesso em www.')
+        ParentFont = False
+      end
+      object lEmissaoViaCanc: TRLLabel
+        Left = 5
+        Top = 30
+        Width = 320
+        Height = 12
+        Align = faTop
+        Alignment = taCenter
+        Caption = 'Emiss'#227'o DD/MM/AAAA HH:MM:SS  - Via Estabelecimento'
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clBlack
+        Font.Height = -9
+        Font.Name = 'Arial'
+        Font.Style = []
+        ParentFont = False
+      end
+      object RLDraw19: TRLDraw
+        Left = 5
+        Top = 42
+        Width = 320
+        Height = 8
+        Align = faTop
+        DrawKind = dkLine
+        Pen.Width = 2
+      end
+      object lCanceladaCanc: TRLLabel
+        Left = 5
+        Top = 86
+        Width = 320
+        Height = 12
+        Align = faTop
+        Alignment = taCenter
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clBlack
+        Font.Height = -9
+        Font.Name = 'Arial'
+        Font.Style = []
+        ParentFont = False
+      end
+      object rllFisco: TRLLabel
+        Left = 5
+        Top = 98
+        Width = 320
+        Height = 12
+        Align = faTop
+        Alignment = taCenter
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clBlack
+        Font.Height = -9
+        Font.Name = 'Arial'
+        Font.Style = []
+        ParentFont = False
+      end
+    end
+    object rlbMensagemContribuinteCanc: TRLBand
+      Left = 10
+      Top = 163
+      Width = 330
+      Height = 30
+      AutoSize = True
+      BandType = btSummary
+      InsideMargins.LeftMargin = 1.000000000000000000
+      InsideMargins.RightMargin = 1.000000000000000000
+      BeforePrint = rlbMensagemContribuinteCancBeforePrint
+      object lMensagemContribuinteCamc: TRLLabel
+        Left = 5
+        Top = 8
+        Width = 320
+        Height = 10
+        Align = faTop
+        Alignment = taCenter
+        Caption = 'AREA DE MENSAGEM DE INTERESSE DO CONTRIBUINTE'
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clBlack
+        Font.Height = -8
+        Font.Name = 'Arial'
+        Font.Style = [fsBold]
+        ParentFont = False
+      end
+      object RLDraw20: TRLDraw
+        Left = 5
+        Top = 0
+        Width = 320
+        Height = 8
+        Align = faTop
+        DrawKind = dkLine
+        Pen.Width = 2
+      end
+      object lObservacoesCanc: TRLMemo
+        Left = 5
+        Top = 18
+        Width = 320
+        Height = 12
+        Align = faTop
+        Alignment = taCenter
+        Behavior = [beSiteExpander]
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clBlack
+        Font.Height = -9
+        Font.Name = 'Arial'
+        Font.Style = []
+        ParentFont = False
+      end
+    end
+  end
+  object rlEvento: TRLReport
+    Left = 483
+    Top = 4
+    Width = 378
+    Height = 1890
+    Margins.LeftMargin = 1.000000000000000000
+    Margins.TopMargin = 2.000000000000000000
+    Margins.RightMargin = 1.000000000000000000
+    Margins.BottomMargin = 0.000000000000000000
+    AllowedBands = [btHeader, btDetail, btSummary, btFooter]
+    Font.Charset = DEFAULT_CHARSET
+    Font.Color = clBlack
+    Font.Height = -9
+    Font.Name = 'Arial'
+    Font.Style = []
+    InsideMargins.LeftMargin = 1.000000000000000000
+    InsideMargins.RightMargin = 1.000000000000000000
+    PageSetup.PaperSize = fpCustom
+    PageSetup.PaperWidth = 80.000000000000000000
+    PageSetup.PaperHeight = 400.000000000000000000
+    PrintDialog = False
+    ShowProgress = False
+    BeforePrint = rlEventoBeforePrint
+    OnDataRecord = rlVendaDataRecord
+    object rlbCabecalhoEvento: TRLBand
+      Left = 10
+      Top = 9
+      Width = 358
+      Height = 38
+      AutoSize = True
+      BandType = btHeader
+      InsideMargins.LeftMargin = 1.000000000000000000
+      InsideMargins.RightMargin = 1.000000000000000000
+      object rlmTitEvento: TRLMemo
+        Left = 5
+        Top = 0
+        Width = 348
+        Height = 14
+        Align = faTop
+        Alignment = taCenter
+        Behavior = [beSiteExpander]
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clBlack
+        Font.Height = -11
+        Font.Name = 'Arial'
+        Font.Style = [fsBold]
+        Lines.Strings = (
+          'DOCUMENTO AUXILIAR DE EVENTO DA NFC-E')
+        ParentFont = False
+      end
+      object rlmAvisoEvento: TRLMemo
+        Left = 5
+        Top = 14
+        Width = 348
+        Height = 12
+        Align = faTop
+        Alignment = taCenter
+        Behavior = [beSiteExpander]
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clBlack
+        Font.Height = -8
+        Font.Name = 'Arial'
+        Font.Style = []
+        Lines.Strings = (
+          
+            'N'#227'o possui valor fiscal, simples representa'#231#227'o do fato indicado ' +
+            'abaixo.')
+        ParentFont = False
+      end
+      object rlmConsulteEvento: TRLMemo
+        Left = 5
+        Top = 26
+        Width = 348
+        Height = 12
+        Align = faTop
+        Alignment = taCenter
+        Behavior = [beSiteExpander]
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clBlack
+        Font.Height = -8
+        Font.Name = 'Arial'
+        Font.Style = []
+        Lines.Strings = (
+          'CONSULTE A AUTENTICIDADE NO SITE DA SEFAZ AUTORIZADORA.')
+        ParentFont = False
+      end
+    end
+    object rlbDadosNotaEvento: TRLBand
+      Left = 10
+      Top = 47
+      Width = 358
+      Height = 44
+      AutoSize = True
+      BandType = btHeader
+      InsideMargins.LeftMargin = 1.000000000000000000
+      InsideMargins.RightMargin = 1.000000000000000000
+      BeforePrint = rlbDadosNotaEventoBeforePrint
+      object rldEvento1: TRLDraw
+        Left = 5
+        Top = 0
+        Width = 348
+        Height = 8
+        Align = faTop
+        DrawKind = dkLine
+        Pen.Width = 2
+      end
+      object rlmDadosNotaEvento: TRLMemo
+        Left = 5
+        Top = 8
+        Width = 348
+        Height = 12
+        Align = faTop
+        Alignment = taCenter
+        Behavior = [beSiteExpander]
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clBlack
+        Font.Height = -9
+        Font.Name = 'Arial'
+        Font.Style = []
+        Lines.Strings = (
+          'MODELO: 99  S'#201'RIE: 999  N'#218'MERO: 999999999')
+        ParentFont = False
+      end
+      object rllTitChaveEvento: TRLLabel
+        Left = 5
+        Top = 20
+        Width = 348
+        Height = 12
+        Align = faTop
+        Alignment = taCenter
+        Caption = 'CHAVE DE ACESSO'
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clBlack
+        Font.Height = -9
+        Font.Name = 'Arial'
+        Font.Style = [fsBold]
+        Layout = tlBottom
+        ParentFont = False
+      end
+      object rlmChaveNFeEvento: TRLMemo
+        Left = 5
+        Top = 32
+        Width = 348
+        Height = 12
+        Align = faTop
+        Alignment = taCenter
+        Behavior = [beSiteExpander]
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clBlack
+        Font.Height = -9
+        Font.Name = 'Arial'
+        Font.Style = []
+        Lines.Strings = (
+          '9999 9999 9999 9999 9999 9999 9999 9999 9999 9999 9999')
+        ParentFont = False
+      end
+    end
+    object rlbQRCodeEvento: TRLBand
+      Left = 10
+      Top = 91
+      Width = 358
+      Height = 157
+      AutoSize = True
+      BandType = btHeader
+      InsideMargins.LeftMargin = 1.000000000000000000
+      InsideMargins.RightMargin = 1.000000000000000000
+      BeforePrint = rlbQRCodeEventoBeforePrint
+      object rldEvento2: TRLDraw
+        Left = 5
+        Top = 0
+        Width = 348
+        Height = 8
+        Align = faTop
+        DrawKind = dkLine
+        Pen.Width = 2
+      end
+      object rllConsultaQRCodeEvento: TRLLabel
+        Left = 5
+        Top = 8
+        Width = 348
+        Height = 12
+        Align = faTop
+        Alignment = taCenter
+        Caption = 'CONSULTAR VIA LEITOR DE QR CODE'
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clBlack
+        Font.Height = -9
+        Font.Name = 'Arial'
+        Font.Style = [fsBold]
+        Layout = tlBottom
+        ParentFont = False
+      end
+      object imgQRCodeEvento: TRLImage
+        Left = 5
+        Top = 20
+        Width = 348
+        Height = 137
+        Align = faTop
+        Center = True
+        Scaled = True
+      end
+    end
+    object rlbDadosEvento: TRLBand
+      Left = 10
+      Top = 248
+      Width = 358
+      Height = 273
+      AutoSize = True
+      BandType = btHeader
+      InsideMargins.LeftMargin = 1.000000000000000000
+      InsideMargins.RightMargin = 1.000000000000000000
+      BeforePrint = rlbDadosEventoBeforePrint
+      object rldEvento3: TRLDraw
+        Left = 5
+        Top = 0
+        Width = 348
+        Height = 8
+        Align = faTop
+        DrawKind = dkLine
+        Pen.Width = 2
+      end
+      object rlmDescEvento: TRLMemo
+        Left = 5
+        Top = 8
+        Width = 348
+        Height = 14
+        Align = faTop
+        Alignment = taCenter
+        Behavior = [beSiteExpander]
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clBlack
+        Font.Height = -11
+        Font.Name = 'Arial'
+        Font.Style = [fsBold]
+        Lines.Strings = (
+          'Descri'#231#227'o do evento')
+        ParentFont = False
+      end
+      object rldEvento4: TRLDraw
+        Left = 5
+        Top = 32
+        Width = 348
+        Height = 8
+        Align = faWidth
+        DrawKind = dkLine
+        Pen.Style = psDot
+      end
+      object rlpTipoEvento: TRLPanel
+        Left = 5
+        Top = 40
+        Width = 348
+        Height = 33
+        Align = faWidth
+        object rllTitTipoEvento: TRLLabel
+          Left = 0
+          Top = 0
+          Width = 348
+          Height = 11
+          Align = faTop
+          Caption = 'TIPO DO EVENTO'
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -9
+          Font.Name = 'Arial'
+          Font.Style = [fsBold]
+          ParentFont = False
+        end
+        object rlmTipoEvento: TRLMemo
+          Left = 0
+          Top = 11
+          Width = 348
+          Height = 22
+          Align = faTop
+          Behavior = [beSiteExpander]
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -9
+          Font.Name = 'Arial'
+          Font.Style = []
+          Lines.Strings = (
+            '999999 - Descri'#231#227'o do evento')
+          ParentFont = False
+        end
+      end
+      object rlpPedidoEvento: TRLPanel
+        Left = 5
+        Top = 73
+        Width = 348
+        Height = 24
+        Align = faWidth
+        object rllTitDataHoraPedido: TRLLabel
+          Left = 0
+          Top = 0
+          Width = 340
+          Height = 11
+          Caption = 'DATA/HORA PEDIDO'
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -9
+          Font.Name = 'Arial'
+          Font.Style = [fsBold]
+          ParentFont = False
+        end
+        object rllDataHoraPedido: TRLLabel
+          Left = 0
+          Top = 11
+          Width = 340
+          Height = 11
+          Caption = 'DD/MM/AAAA HH:MM:SS'
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -9
+          Font.Name = 'Arial'
+          Font.Style = []
+          ParentFont = False
+        end
+      end
+      object rlpAmbienteOrgaoEvento: TRLPanel
+        Left = 5
+        Top = 97
+        Width = 348
+        Height = 24
+        Align = faWidth
+        object rllTitAmbienteEvento: TRLLabel
+          Left = 0
+          Top = 0
+          Width = 95
+          Height = 11
+          Caption = 'AMBIENTE'
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -9
+          Font.Name = 'Arial'
+          Font.Style = [fsBold]
+          ParentFont = False
+        end
+        object rllAmbienteEvento: TRLLabel
+          Left = 0
+          Top = 11
+          Width = 95
+          Height = 11
+          Caption = '2 - HOMOLOGA'#199#195'O'
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -9
+          Font.Name = 'Arial'
+          Font.Style = []
+          ParentFont = False
+        end
+        object rllTitOrgaoEvento: TRLLabel
+          Left = 100
+          Top = 0
+          Width = 60
+          Height = 11
+          Caption = #211'RG'#195'O'
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -9
+          Font.Name = 'Arial'
+          Font.Style = [fsBold]
+          ParentFont = False
+        end
+        object rllOrgaoEvento: TRLLabel
+          Left = 100
+          Top = 11
+          Width = 60
+          Height = 11
+          Caption = 'UF'
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -9
+          Font.Name = 'Arial'
+          Font.Style = []
+          ParentFont = False
+        end
+      end
+      object rlpAutorEvento: TRLPanel
+        Left = 5
+        Top = 121
+        Width = 348
+        Height = 24
+        Align = faWidth
+        object rllTitAutorEvento: TRLLabel
+          Left = 0
+          Top = 0
+          Width = 340
+          Height = 11
+          Caption = 'AUTOR'
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -9
+          Font.Name = 'Arial'
+          Font.Style = [fsBold]
+          ParentFont = False
+        end
+        object rllAutorEvento: TRLLabel
+          Left = 0
+          Top = 11
+          Width = 340
+          Height = 11
+          Caption = '99.999.999/9999-99'
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -9
+          Font.Name = 'Arial'
+          Font.Style = []
+          ParentFont = False
+        end
+      end
+      object rlpSeqEvento: TRLPanel
+        Left = 5
+        Top = 145
+        Width = 348
+        Height = 24
+        Align = faWidth
+        object rllTitSeqEvento: TRLLabel
+          Left = 0
+          Top = 0
+          Width = 340
+          Height = 11
+          Caption = 'SEQUENCIAL ANO'
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -9
+          Font.Name = 'Arial'
+          Font.Style = [fsBold]
+          ParentFont = False
+        end
+        object rllSeqEvento: TRLLabel
+          Left = 0
+          Top = 11
+          Width = 340
+          Height = 11
+          Caption = '9999999999'
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -9
+          Font.Name = 'Arial'
+          Font.Style = []
+          ParentFont = False
+        end
+      end
+      object rlpProtocoloEvento: TRLPanel
+        Left = 5
+        Top = 169
+        Width = 348
+        Height = 32
+        Align = faWidth
+        Borders.Sides = sdAll
+        object rllTitProtocoloEvento: TRLLabel
+          Left = 1
+          Top = 1
+          Width = 346
+          Height = 14
+          Align = faTop
+          Alignment = taCenter
+          Caption = 'N'#218'MERO DO PROTOCOLO'
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -9
+          Font.Name = 'Arial'
+          Font.Style = [fsBold]
+          Layout = tlBottom
+          ParentFont = False
+        end
+        object rlmProtocoloEvento: TRLMemo
+          Left = 1
+          Top = 15
+          Width = 346
+          Height = 16
+          Align = faTop
+          Alignment = taCenter
+          Behavior = [beSiteExpander]
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -12
+          Font.Name = 'Arial'
+          Font.Style = [fsBold]
+          Lines.Strings = (
+            '999999999999999')
+          ParentFont = False
+        end
+      end
+      object rlpRegistroEvento: TRLPanel
+        Left = 5
+        Top = 201
+        Width = 348
+        Height = 24
+        Align = faWidth
+        object rllTitDataHoraRegistro: TRLLabel
+          Left = 0
+          Top = 0
+          Width = 340
+          Height = 11
+          Caption = 'DATA/HORA DO REGISTRO'
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -9
+          Font.Name = 'Arial'
+          Font.Style = [fsBold]
+          ParentFont = False
+        end
+        object rllDataHoraRegistro: TRLLabel
+          Left = 0
+          Top = 11
+          Width = 340
+          Height = 11
+          Caption = 'DD/MM/AAAA HH:MM:SS'
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -9
+          Font.Name = 'Arial'
+          Font.Style = []
+          ParentFont = False
+        end
+      end
+      object rlpOrgaoRecepcaoEvento: TRLPanel
+        Left = 5
+        Top = 225
+        Width = 348
+        Height = 24
+        Align = faWidth
+        object rllTitOrgaoRecepcao: TRLLabel
+          Left = 0
+          Top = 0
+          Width = 340
+          Height = 11
+          Caption = #211'RG'#195'O RECEP'#199#195'O'
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -9
+          Font.Name = 'Arial'
+          Font.Style = [fsBold]
+          ParentFont = False
+        end
+        object rllOrgaoRecepcao: TRLLabel
+          Left = 0
+          Top = 11
+          Width = 340
+          Height = 11
+          Caption = 'UF (verAplic)'
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -9
+          Font.Name = 'Arial'
+          Font.Style = []
+          ParentFont = False
+        end
+      end
+      object rlpSituacaoEvento: TRLPanel
+        Left = 5
+        Top = 249
+        Width = 348
+        Height = 34
+        Align = faWidth
+        object rllTitSituacaoEvento: TRLLabel
+          Left = 0
+          Top = 0
+          Width = 348
+          Height = 11
+          Align = faTop
+          Caption = 'SITUA'#199#195'O DO EVENTO'
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -9
+          Font.Name = 'Arial'
+          Font.Style = [fsBold]
+          ParentFont = False
+        end
+        object rlmSituacaoEvento: TRLMemo
+          Left = 0
+          Top = 11
+          Width = 348
+          Height = 22
+          Align = faTop
+          Behavior = [beSiteExpander]
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -9
+          Font.Name = 'Arial'
+          Font.Style = []
+          Lines.Strings = (
+            '999 - Motivo')
+          ParentFont = False
+        end
+      end
+    end
+    object rlbRodapeEvento: TRLBand
+      Left = 10
+      Top = 521
+      Width = 358
+      Height = 56
+      AutoSize = True
+      BandType = btSummary
+      InsideMargins.LeftMargin = 1.000000000000000000
+      InsideMargins.RightMargin = 1.000000000000000000
+      BeforePrint = rlbRodapeEventoBeforePrint
+      object rldEvento5: TRLDraw
+        Left = 5
+        Top = 0
+        Width = 348
+        Height = 8
+        Align = faTop
+        DrawKind = dkLine
+        Pen.Width = 2
+      end
+      object rllSistemaEvento: TRLLabel
+        Left = 5
+        Top = 8
+        Width = 348
+        Height = 10
+        Align = faTop
+        Alignment = taRightJustify
+        Caption = 'Projeto ACBr'
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clBlack
+        Font.Height = -8
+        Font.Name = 'Arial'
+        Font.Style = [fsBold, fsItalic]
+        Layout = tlBottom
+        ParentFont = False
+        BeforePrint = lSistemaBeforePrint
+      end
+      object rlpGapEspacoFinalEvento: TRLPanel
+        Left = 5
+        Top = 18
+        Width = 348
+        Height = 38
+        Align = faTop
+      end
+    end
+  end
+  object RLHTMLFilter1: TRLHTMLFilter
+    DocumentStyle = dsCSS2
+    DisplayName = 'HTML'
+    Left = 400
+    Top = 131
+  end
+  object RLPDFFilter1: TRLPDFFilter
+    DocumentInfo.Creator = 'Projeto ACBr'
+    DisplayName = 'Documento PDF'
+    Left = 370
+    Top = 430
+  end
+end

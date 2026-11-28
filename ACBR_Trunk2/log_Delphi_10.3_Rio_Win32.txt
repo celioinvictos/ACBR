@@ -1,0 +1,623 @@
+Versao Instalador: 3.3.4.13
+Executado em: 26/11/2026 17:04:54
+Versão do delphi: Delphi 10.3 Rio Win32
+Dir. Instalação : D:\Programacao\Componentes\XE3\ACBR_trunk2\
+Dir. Bibliotecas: D:\Programacao\Componentes\XE3\ACBR_trunk2\Lib\Delphi\LibD26\Win32\<Configuração>
+Modos de compilação: Release, Debug
+Registros órfãos removidos: 0
+Instala pacotes na IDE: True
+Não foi possível obter informações SVN.
+
+-- Pré Instalação...
+Removendo librarypaths da instalação anterior do ACBr na IDE...
+...OK
+Removendo pacotes da instalação anterior do ACBr na IDE...
+...OK
+Criando diretórios de bibliotecas para Win32...
+...OK
+Adicionando library paths para Win32...
+Adicionados 193 diretórios ao Library Path de Win32.
+...OK
+Adicionando a pasta dos BPLs Win32 ao PATH do Delphi...
+...OK
+
+COMPILANDO OS PACOTES Win32 em Release...
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\synapse\ACBr_synapse.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\synapse\ACBr_synapse.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+44712 lines, 0.19 seconds, 380900 bytes code, 29460 bytes data.
+Compilation success
+Pacote "ACBr_synapse.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrComum\ACBr_Comum.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrComum\ACBr_Comum.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+96342 lines, 0.42 seconds, 543748 bytes code, 19880 bytes data.
+Compilation success
+Pacote "ACBr_Comum.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrComum\DCLACBr_Comum.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrComum\DCLACBr_Comum.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+2874 lines, 0.25 seconds, 11504 bytes code, 224 bytes data.
+Compilation success
+Pacote "DCLACBr_Comum.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrOpenSSL\ACBr_OpenSSL.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrOpenSSL\ACBr_OpenSSL.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+18195 lines, 0.25 seconds, 120260 bytes code, 1796 bytes data.
+Compilation success
+Pacote "ACBr_OpenSSL.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrOpenSSL\DCLACBr_OpenSSL.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrOpenSSL\DCLACBr_OpenSSL.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+105 lines, 0.14 seconds, 7224 bytes code, 208 bytes data.
+Compilation success
+Pacote "DCLACBr_OpenSSL.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrLibXML2\ACBr_LibXML2.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrLibXML2\ACBr_LibXML2.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+7832 lines, 0.17 seconds, 39728 bytes code, 464 bytes data.
+Compilation success
+Pacote "ACBr_LibXML2.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrDiversos\ACBr_Diversos.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrDiversos\ACBr_Diversos.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+50159 lines, 0.28 seconds, 268044 bytes code, 8824 bytes data.
+Compilation success
+Pacote "ACBr_Diversos.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrDiversos\DCLACBr_Diversos.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrDiversos\DCLACBr_Diversos.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+2732 lines, 0.20 seconds, 9328 bytes code, 208 bytes data.
+Compilation success
+Pacote "DCLACBr_Diversos.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\PCNComum\ACBr_PCNComum.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\PCNComum\ACBr_PCNComum.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+42649 lines, 0.23 seconds, 192232 bytes code, 1544 bytes data.
+Compilation success
+Pacote "ACBr_PCNComum.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrSerial\ACBr_Serial.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrSerial\ACBr_Serial.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+452415 lines, 0.98 seconds, 2228388 bytes code, 3784 bytes data.
+Compilation success
+Pacote "ACBr_Serial.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrSerial\DCLACBr_Serial.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrSerial\DCLACBr_Serial.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+11006 lines, 0.30 seconds, 26740 bytes code, 220 bytes data.
+Compilation success
+Pacote "DCLACBr_Serial.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrTXT\ACBr_TXTComum.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrTXT\ACBr_TXTComum.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+6756 lines, 0.30 seconds, 196736 bytes code, 27164 bytes data.
+Compilation success
+Pacote "ACBr_TXTComum.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrTXT\ACBrConvenio115\ACBr_Convenio115.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrTXT\ACBrConvenio115\ACBr_Convenio115.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+3862 lines, 0.16 seconds, 40108 bytes code, 332 bytes data.
+Compilation success
+Pacote "ACBr_Convenio115.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrTXT\ACBrConvenio115\DCLACBr_Convenio115.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrTXT\ACBrConvenio115\DCLACBr_Convenio115.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+2642 lines, 0.12 seconds, 7196 bytes code, 208 bytes data.
+Compilation success
+Pacote "DCLACBr_Convenio115.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrTXT\ACBrLFD\ACBr_LFD.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrTXT\ACBrLFD\ACBr_LFD.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+23366 lines, 0.22 seconds, 325976 bytes code, 412 bytes data.
+Compilation success
+Pacote "ACBr_LFD.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrTXT\ACBrLFD\DCLACBr_LFD.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrTXT\ACBrLFD\DCLACBr_LFD.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+2645 lines, 0.16 seconds, 7500 bytes code, 208 bytes data.
+Compilation success
+Pacote "DCLACBr_LFD.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrTXT\ACBrPAF\ACBr_PAF.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrTXT\ACBrPAF\ACBr_PAF.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+58584 lines, 0.25 seconds, 159956 bytes code, 384 bytes data.
+Compilation success
+Pacote "ACBr_PAF.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrTXT\ACBrPAF\DCLACBr_PAF.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrTXT\ACBrPAF\DCLACBr_PAF.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+2643 lines, 0.16 seconds, 7564 bytes code, 208 bytes data.
+Compilation success
+Pacote "DCLACBr_PAF.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrTXT\ACBrSEF2\ACBr_SEF2.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrTXT\ACBrSEF2\ACBr_SEF2.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+44116 lines, 0.22 seconds, 213872 bytes code, 256 bytes data.
+Compilation success
+Pacote "ACBr_SEF2.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrTXT\ACBrSEF2\DCLACBr_SEF2.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrTXT\ACBrSEF2\DCLACBr_SEF2.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+2642 lines, 0.12 seconds, 7276 bytes code, 208 bytes data.
+Compilation success
+Pacote "DCLACBr_SEF2.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrTXT\ACBrSintegra\ACBr_Sintegra.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrTXT\ACBrSintegra\ACBr_Sintegra.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+6596 lines, 0.14 seconds, 94504 bytes code, 208 bytes data.
+Compilation success
+Pacote "ACBr_Sintegra.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrTXT\ACBrSintegra\DCLACBr_Sintegra.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrTXT\ACBrSintegra\DCLACBr_Sintegra.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+101 lines, 0.14 seconds, 7072 bytes code, 208 bytes data.
+Compilation success
+Pacote "DCLACBr_Sintegra.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrTXT\ACBrSPED\ACBr_SPED.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrTXT\ACBrSPED\ACBr_SPED.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+236783 lines, 0.56 seconds, 1644316 bytes code, 752 bytes data.
+Compilation success
+Pacote "ACBr_SPED.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrTXT\ACBrSPED\DCLACBr_SPED.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrTXT\ACBrSPED\DCLACBr_SPED.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+69 lines, 0.17 seconds, 7948 bytes code, 208 bytes data.
+Compilation success
+Pacote "DCLACBr_SPED.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrTXT\ACBrSPED\Importar\ACBr_SPEDImportar.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrTXT\ACBrSPED\Importar\ACBr_SPEDImportar.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+7859 lines, 0.19 seconds, 121612 bytes code, 292 bytes data.
+Compilation success
+Pacote "ACBr_SPEDImportar.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrTXT\ACBrSPED\Importar\DCLACBr_SPEDImportar.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrTXT\ACBrSPED\Importar\DCLACBr_SPEDImportar.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+2643 lines, 0.17 seconds, 7736 bytes code, 208 bytes data.
+Compilation success
+Pacote "DCLACBr_SPEDImportar.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrTXT\ACBrDeSTDA\ACBr_DeSTDA.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrTXT\ACBrDeSTDA\ACBr_DeSTDA.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+3338 lines, 0.16 seconds, 55012 bytes code, 244 bytes data.
+Compilation success
+Pacote "ACBr_DeSTDA.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrTXT\ACBrDeSTDA\DCLACBr_DeSTDA.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrTXT\ACBrDeSTDA\DCLACBr_DeSTDA.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+94 lines, 0.12 seconds, 7216 bytes code, 208 bytes data.
+Compilation success
+Pacote "DCLACBr_DeSTDA.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrTCP\ACBr_TCP.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrTCP\ACBr_TCP.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+195814 lines, 0.73 seconds, 942304 bytes code, 2284 bytes data.
+Compilation success
+Pacote "ACBr_TCP.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrTCP\DCLACBr_TCP.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrTCP\DCLACBr_TCP.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+6548 lines, 0.22 seconds, 30920 bytes code, 224 bytes data.
+Compilation success
+Pacote "DCLACBr_TCP.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrTCP\ACBr_MTER.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrTCP\ACBr_MTER.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+18038 lines, 0.22 seconds, 81816 bytes code, 232 bytes data.
+Compilation success
+Pacote "ACBr_MTER.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrTCP\DCLACBr_MTER.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrTCP\DCLACBr_MTER.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+106 lines, 0.20 seconds, 17820 bytes code, 208 bytes data.
+Compilation success
+Pacote "DCLACBr_MTER.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrBaaS\ACBrBaaS.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrBaaS\ACBrBaaS.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+40567 lines, 0.22 seconds, 421096 bytes code, 248 bytes data.
+Compilation success
+Pacote "ACBrBaaS.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrBaaS\DCLACBrBaaS.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrBaaS\DCLACBrBaaS.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+265 lines, 0.19 seconds, 10660 bytes code, 212 bytes data.
+Compilation success
+Pacote "DCLACBrBaaS.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrPIXCD\ACBr_PIXCD.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrPIXCD\ACBr_PIXCD.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+175297 lines, 0.36 seconds, 791748 bytes code, 500 bytes data.
+Compilation success
+Pacote "ACBr_PIXCD.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrPIXCD\DCLACBr_PIXCD.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrPIXCD\DCLACBr_PIXCD.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+5651 lines, 0.17 seconds, 14548 bytes code, 224 bytes data.
+Compilation success
+Pacote "DCLACBr_PIXCD.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrIntegrador\ACBr_Integrador.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrIntegrador\ACBr_Integrador.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+10021 lines, 0.16 seconds, 49080 bytes code, 224 bytes data.
+Compilation success
+Pacote "ACBr_Integrador.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrIntegrador\DCLACBr_Integrador.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrIntegrador\DCLACBr_Integrador.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+2692 lines, 0.16 seconds, 7352 bytes code, 208 bytes data.
+Compilation success
+Pacote "DCLACBr_Integrador.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrDFe\ACBr_DFeComum.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrDFe\ACBr_DFeComum.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+120849 lines, 0.39 seconds, 465108 bytes code, 940 bytes data.
+Compilation success
+Pacote "ACBr_DFeComum.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrDFe\DCLACBr_DFeComum.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrDFe\DCLACBr_DFeComum.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+2705 lines, 0.17 seconds, 8708 bytes code, 212 bytes data.
+Compilation success
+Pacote "DCLACBr_DFeComum.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrBoleto\ACBr_Boleto.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrBoleto\ACBr_Boleto.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+406392 lines, 0.83 seconds, 3105824 bytes code, 4556 bytes data.
+Compilation success
+Pacote "ACBr_Boleto.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrBoleto\DCLACBr_Boleto.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrBoleto\DCLACBr_Boleto.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+2671 lines, 0.22 seconds, 9952 bytes code, 208 bytes data.
+Compilation success
+Pacote "DCLACBr_Boleto.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrDFe\ACBrNFe\ACBr_NFe.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrDFe\ACBrNFe\ACBr_NFe.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+125772 lines, 0.39 seconds, 1187712 bytes code, 3716 bytes data.
+Compilation success
+Pacote "ACBr_NFe.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrDFe\ACBrNFe\DCLACBr_NFe.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrDFe\ACBrNFe\DCLACBr_NFe.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+2728 lines, 0.31 seconds, 10856 bytes code, 208 bytes data.
+Compilation success
+Pacote "DCLACBr_NFe.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrDFe\ACBrNFe\ACBrECFVirtualNFCe\ACBr_NFCeECFVirtual.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrDFe\ACBrNFe\ACBrECFVirtualNFCe\ACBr_NFCeECFVirtual.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+3670 lines, 0.27 seconds, 36772 bytes code, 208 bytes data.
+Compilation success
+Pacote "ACBr_NFCeECFVirtual.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrDFe\ACBrNFe\ACBrECFVirtualNFCe\DCLACBr_NFCeECFVirtual.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrDFe\ACBrNFe\ACBrECFVirtualNFCe\DCLACBr_NFCeECFVirtual.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+2637 lines, 0.28 seconds, 19864 bytes code, 208 bytes data.
+Compilation success
+Pacote "DCLACBr_NFCeECFVirtual.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrDFe\ACBrCTe\ACBr_CTe.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrDFe\ACBrCTe\ACBr_CTe.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+92726 lines, 0.39 seconds, 816460 bytes code, 3388 bytes data.
+Compilation success
+Pacote "ACBr_CTe.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrDFe\ACBrCTe\DCLACBr_CTe.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrDFe\ACBrCTe\DCLACBr_CTe.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+2728 lines, 0.22 seconds, 10800 bytes code, 208 bytes data.
+Compilation success
+Pacote "DCLACBr_CTe.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrDFe\ACBrNFSeX\ACBr_NFSeX.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrDFe\ACBrNFSeX\ACBr_NFSeX.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+1419994 lines, 2.42 seconds, 5250028 bytes code, 16060 bytes data.
+Compilation success
+Pacote "ACBr_NFSeX.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrDFe\ACBrNFSeX\DCLACBr_NFSeX.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrDFe\ACBrNFSeX\DCLACBr_NFSeX.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+2750 lines, 0.41 seconds, 14080 bytes code, 208 bytes data.
+Compilation success
+Pacote "DCLACBr_NFSeX.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrDFe\ACBrMDFe\ACBr_MDFe.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrDFe\ACBrMDFe\ACBr_MDFe.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+78960 lines, 0.34 seconds, 426340 bytes code, 1752 bytes data.
+Compilation success
+Pacote "ACBr_MDFe.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrDFe\ACBrMDFe\DCLACBr_MDFe.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrDFe\ACBrMDFe\DCLACBr_MDFe.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+5333 lines, 0.23 seconds, 10712 bytes code, 208 bytes data.
+Compilation success
+Pacote "DCLACBr_MDFe.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrDFe\ACBrGNRE\ACBr_GNRE.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrDFe\ACBrGNRE\ACBr_GNRE.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+67120 lines, 0.31 seconds, 162800 bytes code, 336 bytes data.
+Compilation success
+Pacote "ACBr_GNRE.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrDFe\ACBrGNRE\DCLACBr_GNRE.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrDFe\ACBrGNRE\DCLACBr_GNRE.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+2758 lines, 0.27 seconds, 10468 bytes code, 208 bytes data.
+Compilation success
+Pacote "DCLACBr_GNRE.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrDFe\ACBreSocial\ACBre_Social.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrDFe\ACBreSocial\ACBre_Social.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+270715 lines, 0.62 seconds, 1424052 bytes code, 5000 bytes data.
+Compilation success
+Pacote "ACBre_Social.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrDFe\ACBreSocial\DCLACBre_Social.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrDFe\ACBreSocial\DCLACBre_Social.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+5346 lines, 0.38 seconds, 10912 bytes code, 208 bytes data.
+Compilation success
+Pacote "DCLACBre_Social.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrDFe\ACBrReinf\ACBr_Reinf.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrDFe\ACBrReinf\ACBr_Reinf.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+125741 lines, 0.52 seconds, 686712 bytes code, 788 bytes data.
+Compilation success
+Pacote "ACBr_Reinf.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrDFe\ACBrReinf\DCLACBr_Reinf.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrDFe\ACBrReinf\DCLACBr_Reinf.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+5318 lines, 0.30 seconds, 10500 bytes code, 208 bytes data.
+Compilation success
+Pacote "DCLACBr_Reinf.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrSAT\ACBr_SAT.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrSAT\ACBr_SAT.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+53344 lines, 0.27 seconds, 278424 bytes code, 628 bytes data.
+Compilation success
+Pacote "ACBr_SAT.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrSAT\DCLACBr_SAT.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrSAT\DCLACBr_SAT.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+2686 lines, 0.22 seconds, 8908 bytes code, 208 bytes data.
+Compilation success
+Pacote "DCLACBr_SAT.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrSAT\ACBrECFVirtualSAT\ACBr_SATECFVirtual.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrSAT\ACBrECFVirtualSAT\ACBr_SATECFVirtual.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+3310 lines, 0.38 seconds, 29804 bytes code, 208 bytes data.
+Compilation success
+Pacote "ACBr_SATECFVirtual.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrSAT\ACBrECFVirtualSAT\DCLACBr_SATECFVirtual.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrSAT\ACBrECFVirtualSAT\DCLACBr_SATECFVirtual.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+61 lines, 0.28 seconds, 19592 bytes code, 208 bytes data.
+Compilation success
+Pacote "DCLACBr_SATECFVirtual.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrDFe\ACBrSATWS\ACBr_SATWS.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrDFe\ACBrSATWS\ACBr_SATWS.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+13740 lines, 0.22 seconds, 33984 bytes code, 220 bytes data.
+Compilation success
+Pacote "ACBr_SATWS.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrDFe\ACBrSATWS\DCLACBr_SATWS.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrDFe\ACBrSATWS\DCLACBr_SATWS.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+2697 lines, 0.38 seconds, 9956 bytes code, 208 bytes data.
+Compilation success
+Pacote "DCLACBr_SATWS.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrDFe\ACBrBlocoX\ACBr_BlocoX.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrDFe\ACBrBlocoX\ACBr_BlocoX.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+24608 lines, 0.23 seconds, 100172 bytes code, 236 bytes data.
+Compilation success
+Pacote "ACBr_BlocoX.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrDFe\ACBrBlocoX\DCLACBr_BlocoX.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrDFe\ACBrBlocoX\DCLACBr_BlocoX.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+2702 lines, 0.27 seconds, 10048 bytes code, 208 bytes data.
+Compilation success
+Pacote "DCLACBr_BlocoX.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrDFe\ACBrBPe\ACBr_BPe.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrDFe\ACBrBPe\ACBr_BPe.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+58463 lines, 0.42 seconds, 292560 bytes code, 1724 bytes data.
+Compilation success
+Pacote "ACBr_BPe.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrDFe\ACBrBPe\DCLACBr_BPe.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrDFe\ACBrBPe\DCLACBr_BPe.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+2729 lines, 0.28 seconds, 10672 bytes code, 208 bytes data.
+Compilation success
+Pacote "DCLACBr_BPe.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrDFe\ACBrANe\ACBr_ANe.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrDFe\ACBrANe\ACBr_ANe.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+66168 lines, 0.36 seconds, 111736 bytes code, 372 bytes data.
+Compilation success
+Pacote "ACBr_ANe.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrDFe\ACBrANe\DCLACBr_ANe.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrDFe\ACBrANe\DCLACBr_ANe.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+2731 lines, 0.33 seconds, 10536 bytes code, 208 bytes data.
+Compilation success
+Pacote "DCLACBr_ANe.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrDFe\ACBrCIOT\ACBr_CIOT.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrDFe\ACBrCIOT\ACBr_CIOT.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+55759 lines, 0.38 seconds, 412844 bytes code, 1076 bytes data.
+Compilation success
+Pacote "ACBr_CIOT.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrDFe\ACBrCIOT\DCLACBr_CIOT.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrDFe\ACBrCIOT\DCLACBr_CIOT.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+5335 lines, 0.28 seconds, 10452 bytes code, 208 bytes data.
+Compilation success
+Pacote "DCLACBr_CIOT.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrTEFD\ACBr_TEFD.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrTEFD\ACBr_TEFD.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+219683 lines, 0.62 seconds, 1138388 bytes code, 840 bytes data.
+Compilation success
+Pacote "ACBr_TEFD.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrTEFD\DCLACBr_TEFD.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrTEFD\DCLACBr_TEFD.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+5255 lines, 0.22 seconds, 8108 bytes code, 208 bytes data.
+Compilation success
+Pacote "DCLACBr_TEFD.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrDFe\ACBrNFe\DANFE\NFCe\EscPos\ACBr_NFeDanfeESCPOS.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrDFe\ACBrNFe\DANFE\NFCe\EscPos\ACBr_NFeDanfeESCPOS.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+3992 lines, 0.42 seconds, 52368 bytes code, 212 bytes data.
+Compilation success
+Pacote "ACBr_NFeDanfeESCPOS.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrDFe\ACBrNFe\DANFE\NFCe\EscPos\DCLACBr_NFeDanfeESCPOS.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrDFe\ACBrNFe\DANFE\NFCe\EscPos\DCLACBr_NFeDanfeESCPOS.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+2637 lines, 0.33 seconds, 19536 bytes code, 208 bytes data.
+Compilation success
+Pacote "DCLACBr_NFeDanfeESCPOS.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrSAT\Extrato\EscPos\ACBr_SATExtratoESCPOS.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrSAT\Extrato\EscPos\ACBr_SATExtratoESCPOS.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+3535 lines, 0.33 seconds, 40692 bytes code, 208 bytes data.
+Compilation success
+Pacote "ACBr_SATExtratoESCPOS.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrSAT\Extrato\EscPos\DCLACBr_SATExtratoESCPOS.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrSAT\Extrato\EscPos\DCLACBr_SATExtratoESCPOS.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+2671 lines, 0.30 seconds, 19264 bytes code, 208 bytes data.
+Compilation success
+Pacote "DCLACBr_SATExtratoESCPOS.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrDFe\ACBrBPe\DABPE\EscPos\ACBr_BPeDabpeESCPOS.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrDFe\ACBrBPe\DABPE\EscPos\ACBr_BPeDabpeESCPOS.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+3379 lines, 0.30 seconds, 37740 bytes code, 208 bytes data.
+Compilation success
+Pacote "ACBr_BPeDabpeESCPOS.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrDFe\ACBrBPe\DABPE\EscPos\DCLACBr_BPeDabpeESCPOS.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrDFe\ACBrBPe\DABPE\EscPos\DCLACBr_BPeDabpeESCPOS.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+2715 lines, 0.36 seconds, 19400 bytes code, 208 bytes data.
+Compilation success
+Pacote "DCLACBr_BPeDabpeESCPOS.dpk" compilado com sucesso.
+Compiling package D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrDFe\ACBrDFeReportRL.dpk
+"C:\Program Files (x86)\Embarcadero\Studio\20.0\bin\dcc32.exe" "D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrDFe\ACBrDFeReportRL.dpk"
+Embarcadero Delphi for Win32 compiler version 33.0
+Copyright (c) 1983,2017 Embarcadero Technologies, Inc.
+ACBrDFeReportRL.dpk(32) Fatal: E2202 Required package 'frce' not found
+Compilation failure
+--- Detalhes da falha ---
+Pacote.........: D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrDFe\ACBrDFeReportRL.dpk
+Pacote existe..: True
+Dir. Library...: D:\Programacao\Componentes\XE3\ACBR_trunk2\Lib\Delphi\LibD26\Win32\Release
+Parametros.....:
+(gravados em D:\Programacao\Componentes\XE3\ACBR_trunk2\Pacotes\Delphi\ACBrDFe\ACBrDFeReportRL.cfg)
+-B
+-Q
+-H-
+-W-
+-$O+
+-$W-
+-$D-
+-$L-
+-$Y-
+-$C-
+-DRELEASE
+-$Q-
+-$R-
+-U"C:\Program Files (x86)\Embarcadero\Studio\20.0\lib\Win32\release"
+-U"c:\program files (x86)\embarcadero\studio\20.0\lib\Win32\release;C:\Users\Invictos\Documents\Embarcadero\Studio\20.0\Imports;c:\program files (x86)\embarcadero\studio\20.0\Imports;C:\Users\Public\Documents\Embarcadero\Studio\20.0\Dcp;c:\program files (x86)\embarcadero\studio\20.0\include;C:\Users\Invictos\Documents\tmssoftware\TMS VCL Cloud Pack\;C:\Users\Invictos\Documents\tmssoftware\TMS VCL Cloud Pack\Delphi103Rio\Win32\Release;D:\Programacao\Componentes\XE3\fortesreport-ce-master\Binary\LibD26;D:\Programacao\Componentes\XE3\ACBR_trunk2\Lib\Delphi\LibD26\Win32\Release;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrAndroid;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrBaaS;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrBoleto;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrBoleto\FC\Fast;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrBoleto\FC\Fortes;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrBoleto\FC\FPDF;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrBoleto\WS;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrComum;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDebitoAutomatico;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDebitoAutomatico\Bancos;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDebitoAutomatico\Base;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDebitoAutomatico\Base\Provider;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDebitoAutomatico\Modelos;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrANe;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrANe\Base;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrANe\Base\Seguradoras;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrANe\Base\WebServices;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrANe\PCNANe;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrANe\Seguradoras;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrBlocoX;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrBlocoX\PCNBlocoX;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrBPe;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrBPe\Base;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrBPe\Base\Servicos;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrBPe\DABPE;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrBPe\DABPE\EscPos;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrBPe\DABPE\Fast;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrBPe\DABPE\FPDF;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrCIOT;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrCIOT\Base;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrCIOT\PCNCIOT;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrCTe;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrCTe\Base;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrCTe\Base\Servicos;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrCTe\DACTE;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrCTe\DACTE\Fast;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrCTe\DACTE\Fortes;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrCTe\DACTE\FPDF;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrCTe\PCNCTe;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrDCe;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrDCe\Base;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrDCe\Base\Servicos;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrDCe\DACE;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrDCe\DACE\Fortes;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrDeRE;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrDeRE\Base;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrDeRE\Base\Eventos;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrDeRE\Base\Servicos;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrDI;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrDI\PCNDI;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBreSocial;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBreSocial\PCNeSocial;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrGNRE;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrGNRE\GNRE;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrGNRE\GNRE\Fast;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrGNRE\GNRE\Fortes;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrGNRE\PCNGNRE;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrGTIN;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrGTIN\Base;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrGTIN\Base\Servicos;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrMDFe;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrMDFe\Base;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrMDFe\Base\Servicos;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrMDFe\DAMDFE;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrMDFe\DAMDFE\Fast;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrMDFe\DAMDFE\Fortes;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrMDFe\DAMDFE\FPDF;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrMDFe\PCNMDFe;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNF3e;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNF3e\Base;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNF3e\Base\Servicos;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNF3e\DANF3e;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNF3e\DANF3e\EscPos;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNF3e\DANF3e\Fortes;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFAg;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFAg\Base;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFAg\Base\Servicos;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFAg\DANFAg;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFCom;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFCom\Base;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFCom\Base\Servicos;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFCom\DANFCom;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFCom\DANFCom\Fortes;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFe;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFe\ACBrECFVirtualNFCe;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFe\Base;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFe\Base\Servicos;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFe\DANFE;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFe\DANFE\NFCe\EscPos;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFe\DANFE\NFCe\Fortes;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFe\DANFE\NFCe\FPDF;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFe\DANFE\NFe\Fast;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFe\DANFE\NFe\Fortes;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFe\DANFE\NFe\FPDF;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFe\PCNNFe;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFeABI;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFeABI\Base;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFeABI\Base\Servicos;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFeABI\DANFeABI;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFeABI\DANFeABI\FPDF;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFGas;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFGas\Base;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFGas\Base\Servicos;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFGas\DANFGas;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFSe;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFSe\DANFSE;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFSe\DANFSE\Fast;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFSe\DANFSE\Fortes;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFSe\PCNNFSe;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFSe\Provedores;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFSeX;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFSeX\Base;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFSeX\Base\Provedores;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFSeX\Base\WebServices;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFSeX\DANFSE;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFSeX\DANFSE\Fast;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFSeX\DANFSE\Fortes;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFSeX\DANFSE\FPDF;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFSeX\Modelos;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFSeX\Provedores;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrONE;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrONE\Base;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrONE\Base\Servicos;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrPAFNFCe;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrReinf;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrReinf\PCNReinf;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrSATWS;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrSATWS\PCNSATWS;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\Comum;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDiversos;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrIntegrador;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrIntegrador\pcnVFPe;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrLibXML2;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrOpenDelivery;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrOpenSSL;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrPagFor;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrPagFor\Bancos;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrPagFor\Base;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrPagFor\Base\Provider;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrPagFor\Modelos;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrPicPay;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrPIXCD;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrSAT;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrSAT\ACBrECFVirtualSAT;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrSAT\Extrato;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrSAT\Extrato\EscPos;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrSAT\Extrato\Fast;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrSAT\Extrato\Fortes;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrSAT\Extrato\FPDF;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrSAT\PCNSAT;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrSerial;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrTCP;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrTCP\ACBrConsultaCNPJ;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrTEFD;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrTXT;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrTXT\ACBrADRCST;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrTXT\ACBrConvenio115;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrTXT\ACBrDeSTDA;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrTXT\ACBrEDI;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrTXT\ACBrLCDPR;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrTXT\ACBrLFD;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrTXT\ACBrOFX;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrTXT\ACBrPAF;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrTXT\ACBrPonto;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrTXT\ACBrSEF2;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrTXT\ACBrSintegra;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrTXT\ACBrSPED;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrTXT\ACBrSPED\ACBrSPEDContabil;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrTXT\ACBrSPED\ACBrSPEDECF;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrTXT\ACBrSPED\ACBrSPEDFiscal;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrTXT\ACBrSPED\ACBrSPEDFiscalImportar;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrTXT\ACBrSPED\ACBrSPEDPisCofins;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrTXT\ACBrSPED\ACBrSPEDPisCofinsImportar;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrTXT\SintegraSultan;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\PCNComum;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\Terceiros\AJBarcode;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\Terceiros\CodeGear;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\Terceiros\DelphiZXingQRCode;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\Terceiros\Elgin;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\Terceiros\FastStringReplace;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\Terceiros\FPDF-Pascal;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\Terceiros\Gertec;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\Terceiros\GZIPUtils;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\Terceiros\JediWin32API;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\Terceiros\json4delphi\src;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\Terceiros\JsonDataObjects\Source;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\Terceiros\LibXmlSec;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\Terceiros\Ole;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\Terceiros\synalist;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\Terceiros\TGif;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\Terceiros\ZLibExGZ"
+-U"D:\Programacao\Componentes\XE3\ACBR_trunk2\Lib\Delphi\LibD26\Win32\Release"
+-I"c:\program files (x86)\embarcadero\studio\20.0\lib\Win32\release;C:\Users\Invictos\Documents\Embarcadero\Studio\20.0\Imports;c:\program files (x86)\embarcadero\studio\20.0\Imports;C:\Users\Public\Documents\Embarcadero\Studio\20.0\Dcp;c:\program files (x86)\embarcadero\studio\20.0\include;C:\Users\Invictos\Documents\tmssoftware\TMS VCL Cloud Pack\;C:\Users\Invictos\Documents\tmssoftware\TMS VCL Cloud Pack\Delphi103Rio\Win32\Release;D:\Programacao\Componentes\XE3\fortesreport-ce-master\Binary\LibD26;D:\Programacao\Componentes\XE3\ACBR_trunk2\Lib\Delphi\LibD26\Win32\Release;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrAndroid;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrBaaS;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrBoleto;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrBoleto\FC\Fast;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrBoleto\FC\Fortes;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrBoleto\FC\FPDF;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrBoleto\WS;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrComum;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDebitoAutomatico;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDebitoAutomatico\Bancos;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDebitoAutomatico\Base;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDebitoAutomatico\Base\Provider;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDebitoAutomatico\Modelos;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrANe;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrANe\Base;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrANe\Base\Seguradoras;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrANe\Base\WebServices;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrANe\PCNANe;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrANe\Seguradoras;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrBlocoX;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrBlocoX\PCNBlocoX;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrBPe;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrBPe\Base;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrBPe\Base\Servicos;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrBPe\DABPE;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrBPe\DABPE\EscPos;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrBPe\DABPE\Fast;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrBPe\DABPE\FPDF;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrCIOT;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrCIOT\Base;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrCIOT\PCNCIOT;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrCTe;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrCTe\Base;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrCTe\Base\Servicos;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrCTe\DACTE;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrCTe\DACTE\Fast;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrCTe\DACTE\Fortes;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrCTe\DACTE\FPDF;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrCTe\PCNCTe;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrDCe;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrDCe\Base;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrDCe\Base\Servicos;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrDCe\DACE;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrDCe\DACE\Fortes;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrDeRE;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrDeRE\Base;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrDeRE\Base\Eventos;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrDeRE\Base\Servicos;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrDI;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrDI\PCNDI;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBreSocial;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBreSocial\PCNeSocial;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrGNRE;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrGNRE\GNRE;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrGNRE\GNRE\Fast;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrGNRE\GNRE\Fortes;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrGNRE\PCNGNRE;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrGTIN;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrGTIN\Base;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrGTIN\Base\Servicos;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrMDFe;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrMDFe\Base;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrMDFe\Base\Servicos;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrMDFe\DAMDFE;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrMDFe\DAMDFE\Fast;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrMDFe\DAMDFE\Fortes;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrMDFe\DAMDFE\FPDF;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrMDFe\PCNMDFe;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNF3e;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNF3e\Base;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNF3e\Base\Servicos;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNF3e\DANF3e;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNF3e\DANF3e\EscPos;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNF3e\DANF3e\Fortes;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFAg;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFAg\Base;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFAg\Base\Servicos;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFAg\DANFAg;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFCom;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFCom\Base;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFCom\Base\Servicos;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFCom\DANFCom;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFCom\DANFCom\Fortes;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFe;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFe\ACBrECFVirtualNFCe;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFe\Base;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFe\Base\Servicos;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFe\DANFE;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFe\DANFE\NFCe\EscPos;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFe\DANFE\NFCe\Fortes;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFe\DANFE\NFCe\FPDF;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFe\DANFE\NFe\Fast;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFe\DANFE\NFe\Fortes;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFe\DANFE\NFe\FPDF;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFe\PCNNFe;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFeABI;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFeABI\Base;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFeABI\Base\Servicos;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFeABI\DANFeABI;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFeABI\DANFeABI\FPDF;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFGas;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFGas\Base;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFGas\Base\Servicos;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFGas\DANFGas;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFSe;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFSe\DANFSE;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFSe\DANFSE\Fast;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFSe\DANFSE\Fortes;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFSe\PCNNFSe;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFSe\Provedores;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFSeX;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFSeX\Base;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFSeX\Base\Provedores;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFSeX\Base\WebServices;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFSeX\DANFSE;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFSeX\DANFSE\Fast;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFSeX\DANFSE\Fortes;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFSeX\DANFSE\FPDF;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFSeX\Modelos;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFSeX\Provedores;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrONE;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrONE\Base;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrONE\Base\Servicos;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrPAFNFCe;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrReinf;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrReinf\PCNReinf;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrSATWS;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrSATWS\PCNSATWS;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\Comum;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDiversos;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrIntegrador;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrIntegrador\pcnVFPe;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrLibXML2;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrOpenDelivery;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrOpenSSL;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrPagFor;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrPagFor\Bancos;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrPagFor\Base;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrPagFor\Base\Provider;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrPagFor\Modelos;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrPicPay;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrPIXCD;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrSAT;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrSAT\ACBrECFVirtualSAT;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrSAT\Extrato;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrSAT\Extrato\EscPos;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrSAT\Extrato\Fast;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrSAT\Extrato\Fortes;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrSAT\Extrato\FPDF;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrSAT\PCNSAT;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrSerial;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrTCP;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrTCP\ACBrConsultaCNPJ;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrTEFD;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrTXT;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrTXT\ACBrADRCST;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrTXT\ACBrConvenio115;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrTXT\ACBrDeSTDA;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrTXT\ACBrEDI;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrTXT\ACBrLCDPR;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrTXT\ACBrLFD;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrTXT\ACBrOFX;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrTXT\ACBrPAF;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrTXT\ACBrPonto;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrTXT\ACBrSEF2;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrTXT\ACBrSintegra;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrTXT\ACBrSPED;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrTXT\ACBrSPED\ACBrSPEDContabil;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrTXT\ACBrSPED\ACBrSPEDECF;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrTXT\ACBrSPED\ACBrSPEDFiscal;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrTXT\ACBrSPED\ACBrSPEDFiscalImportar;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrTXT\ACBrSPED\ACBrSPEDPisCofins;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrTXT\ACBrSPED\ACBrSPEDPisCofinsImportar;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrTXT\SintegraSultan;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\PCNComum;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\Terceiros\AJBarcode;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\Terceiros\CodeGear;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\Terceiros\DelphiZXingQRCode;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\Terceiros\Elgin;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\Terceiros\FastStringReplace;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\Terceiros\FPDF-Pascal;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\Terceiros\Gertec;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\Terceiros\GZIPUtils;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\Terceiros\JediWin32API;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\Terceiros\json4delphi\src;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\Terceiros\JsonDataObjects\Source;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\Terceiros\LibXmlSec;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\Terceiros\Ole;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\Terceiros\synalist;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\Terceiros\TGif;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\Terceiros\ZLibExGZ"
+-R"c:\program files (x86)\embarcadero\studio\20.0\lib\Win32\release;C:\Users\Invictos\Documents\Embarcadero\Studio\20.0\Imports;c:\program files (x86)\embarcadero\studio\20.0\Imports;C:\Users\Public\Documents\Embarcadero\Studio\20.0\Dcp;c:\program files (x86)\embarcadero\studio\20.0\include;C:\Users\Invictos\Documents\tmssoftware\TMS VCL Cloud Pack\;C:\Users\Invictos\Documents\tmssoftware\TMS VCL Cloud Pack\Delphi103Rio\Win32\Release;D:\Programacao\Componentes\XE3\fortesreport-ce-master\Binary\LibD26;D:\Programacao\Componentes\XE3\ACBR_trunk2\Lib\Delphi\LibD26\Win32\Release;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrAndroid;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrBaaS;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrBoleto;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrBoleto\FC\Fast;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrBoleto\FC\Fortes;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrBoleto\FC\FPDF;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrBoleto\WS;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrComum;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDebitoAutomatico;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDebitoAutomatico\Bancos;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDebitoAutomatico\Base;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDebitoAutomatico\Base\Provider;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDebitoAutomatico\Modelos;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrANe;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrANe\Base;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrANe\Base\Seguradoras;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrANe\Base\WebServices;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrANe\PCNANe;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrANe\Seguradoras;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrBlocoX;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrBlocoX\PCNBlocoX;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrBPe;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrBPe\Base;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrBPe\Base\Servicos;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrBPe\DABPE;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrBPe\DABPE\EscPos;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrBPe\DABPE\Fast;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrBPe\DABPE\FPDF;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrCIOT;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrCIOT\Base;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrCIOT\PCNCIOT;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrCTe;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrCTe\Base;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrCTe\Base\Servicos;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrCTe\DACTE;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrCTe\DACTE\Fast;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrCTe\DACTE\Fortes;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrCTe\DACTE\FPDF;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrCTe\PCNCTe;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrDCe;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrDCe\Base;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrDCe\Base\Servicos;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrDCe\DACE;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrDCe\DACE\Fortes;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrDeRE;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrDeRE\Base;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrDeRE\Base\Eventos;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrDeRE\Base\Servicos;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrDI;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrDI\PCNDI;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBreSocial;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBreSocial\PCNeSocial;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrGNRE;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrGNRE\GNRE;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrGNRE\GNRE\Fast;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrGNRE\GNRE\Fortes;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrGNRE\PCNGNRE;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrGTIN;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrGTIN\Base;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrGTIN\Base\Servicos;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrMDFe;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrMDFe\Base;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrMDFe\Base\Servicos;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrMDFe\DAMDFE;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrMDFe\DAMDFE\Fast;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrMDFe\DAMDFE\Fortes;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrMDFe\DAMDFE\FPDF;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrMDFe\PCNMDFe;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNF3e;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNF3e\Base;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNF3e\Base\Servicos;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNF3e\DANF3e;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNF3e\DANF3e\EscPos;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNF3e\DANF3e\Fortes;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFAg;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFAg\Base;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFAg\Base\Servicos;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFAg\DANFAg;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFCom;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFCom\Base;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFCom\Base\Servicos;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFCom\DANFCom;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFCom\DANFCom\Fortes;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFe;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFe\ACBrECFVirtualNFCe;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFe\Base;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFe\Base\Servicos;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFe\DANFE;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFe\DANFE\NFCe\EscPos;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFe\DANFE\NFCe\Fortes;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFe\DANFE\NFCe\FPDF;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFe\DANFE\NFe\Fast;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFe\DANFE\NFe\Fortes;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFe\DANFE\NFe\FPDF;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFe\PCNNFe;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFeABI;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFeABI\Base;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFeABI\Base\Servicos;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFeABI\DANFeABI;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFeABI\DANFeABI\FPDF;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFGas;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFGas\Base;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFGas\Base\Servicos;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFGas\DANFGas;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFSe;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFSe\DANFSE;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFSe\DANFSE\Fast;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFSe\DANFSE\Fortes;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFSe\PCNNFSe;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFSe\Provedores;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFSeX;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFSeX\Base;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFSeX\Base\Provedores;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFSeX\Base\WebServices;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFSeX\DANFSE;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFSeX\DANFSE\Fast;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFSeX\DANFSE\Fortes;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFSeX\DANFSE\FPDF;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFSeX\Modelos;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrNFSeX\Provedores;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrONE;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrONE\Base;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrONE\Base\Servicos;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrPAFNFCe;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrReinf;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrReinf\PCNReinf;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrSATWS;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\ACBrSATWS\PCNSATWS;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDFe\Comum;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrDiversos;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrIntegrador;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrIntegrador\pcnVFPe;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrLibXML2;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrOpenDelivery;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrOpenSSL;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrPagFor;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrPagFor\Bancos;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrPagFor\Base;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrPagFor\Base\Provider;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrPagFor\Modelos;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrPicPay;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrPIXCD;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrSAT;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrSAT\ACBrECFVirtualSAT;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrSAT\Extrato;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrSAT\Extrato\EscPos;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrSAT\Extrato\Fast;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrSAT\Extrato\Fortes;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrSAT\Extrato\FPDF;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrSAT\PCNSAT;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrSerial;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrTCP;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrTCP\ACBrConsultaCNPJ;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrTEFD;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrTXT;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrTXT\ACBrADRCST;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrTXT\ACBrConvenio115;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrTXT\ACBrDeSTDA;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrTXT\ACBrEDI;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrTXT\ACBrLCDPR;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrTXT\ACBrLFD;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrTXT\ACBrOFX;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrTXT\ACBrPAF;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrTXT\ACBrPonto;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrTXT\ACBrSEF2;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrTXT\ACBrSintegra;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrTXT\ACBrSPED;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrTXT\ACBrSPED\ACBrSPEDContabil;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrTXT\ACBrSPED\ACBrSPEDECF;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrTXT\ACBrSPED\ACBrSPEDFiscal;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrTXT\ACBrSPED\ACBrSPEDFiscalImportar;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrTXT\ACBrSPED\ACBrSPEDPisCofins;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrTXT\ACBrSPED\ACBrSPEDPisCofinsImportar;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\ACBrTXT\SintegraSultan;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\PCNComum;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\Terceiros\AJBarcode;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\Terceiros\CodeGear;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\Terceiros\DelphiZXingQRCode;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\Terceiros\Elgin;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\Terceiros\FastStringReplace;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\Terceiros\FPDF-Pascal;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\Terceiros\Gertec;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\Terceiros\GZIPUtils;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\Terceiros\JediWin32API;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\Terceiros\json4delphi\src;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\Terceiros\JsonDataObjects\Source;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\Terceiros\LibXmlSec;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\Terceiros\Ole;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\Terceiros\synalist;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\Terceiros\TGif;D:\Programacao\Componentes\XE3\ACBR_trunk2\Fontes\Terceiros\ZLibExGZ"
+-N0"D:\Programacao\Componentes\XE3\ACBR_trunk2\Lib\Delphi\LibD26\Win32\Release"
+-LE"D:\Programacao\Componentes\XE3\ACBR_trunk2\Lib\Delphi\LibD26\Win32\Release"
+-LN"D:\Programacao\Componentes\XE3\ACBR_trunk2\Lib\Delphi\LibD26\Win32\Release"
+-NSSystem;Xml;Data;Datasnap;Web;Soap;Data.Win;Datasnap.Win;Web.Win;Soap.Win;Xml.Win;Winapi;System.Win;Bde;Vcl;Vcl.Imaging;Vcl.Touch;Vcl.Samples;Vcl.Shell;
+
+-------------------------
+Erro ao compilar o pacote "ACBrDFeReportRL.dpk".
+Abortando... Ocorreram erros na compilação dos pacotes.
+Instalação interrompida: o alvo "RAD Studio 10.3 Win32" terminou com erros.

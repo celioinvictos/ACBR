@@ -1,0 +1,267 @@
+{******************************************************************************}
+{ Projeto: Componentes ACBr                                                    }
+{  Biblioteca multiplataforma de componentes Delphi para intera��o com equipa- }
+{ mentos de Automa��o Comercial utilizados no Brasil                           }
+{                                                                              }
+{  Voc� pode obter a �ltima vers�o desse arquivo na pagina do  Projeto ACBr    }
+{ Componentes localizado em      http://www.sourceforge.net/projects/acbr      }
+{                                                                              }
+{  Esta biblioteca � software livre; voc� pode redistribu�-la e/ou modific�-la }
+{ sob os termos da Licen�a P�blica Geral Menor do GNU conforme publicada pela  }
+{ Free Software Foundation; tanto a vers�o 2.1 da Licen�a, ou (a seu crit�rio) }
+{ qualquer vers�o posterior.                                                   }
+{                                                                              }
+{  Esta biblioteca � distribu�da na expectativa de que seja �til, por�m, SEM   }
+{ NENHUMA GARANTIA; nem mesmo a garantia impl�cita de COMERCIABILIDADE OU      }
+{ ADEQUA��O A UMA FINALIDADE ESPEC�FICA. Consulte a Licen�a P�blica Geral Menor}
+{ do GNU para mais detalhes. (Arquivo LICEN�A.TXT ou LICENSE.TXT)              }
+{                                                                              }
+{  Voc� deve ter recebido uma c�pia da Licen�a P�blica Geral Menor do GNU junto}
+{ com esta biblioteca; se n�o, escreva para a Free Software Foundation, Inc.,  }
+{ no endere�o 59 Temple Street, Suite 330, Boston, MA 02111-1307 USA.          }
+{ Voc� tamb�m pode obter uma copia da licen�a em:                              }
+{ http://www.opensource.org/licenses/lgpl-license.php                          }
+{                                                                              }
+{ Daniel Sim�es de Almeida - daniel@projetoacbr.com.br - www.projetoacbr.com.br}
+{       Rua Coronel Aureliano de Camargo, 963 - Tatu� - SP - 18270-170         }
+{******************************************************************************}
+Agradecimentos:
+
+* Administradores:
+- Daniel Sim�es de Almeida
+
+{******************************************************************************
+|* ACBrLibNFSe
+|*
+|* PROP�SITO: Registro de Altera��es
+******************************************************************************}
+
+S�mbolo : Significado
+
+[+]     : Novo recurso
+[*]     : Recurso modificado/melhorado
+[-]     : Corre��o de Bug (assim esperamos)
+
+09/10/2025
+-- ACBrLibNFSeConsoleMT.lpi, ACBrLibNFSeConsoleMTDemo.lpi --
+[+] TK-7487 - Habilita 16KB de alinhamento nos LPI console da ACBrLibNFSe, obs: para ndk <=r22b
+   Adiciona flags de linker -k-z" common-page-size=16384" e -k-z" max-page-size=16384" 
+   no perfil de compilação android-arm64-v8a para resolver problemas de alinhamento de página e compatibilizar com Android 15+.
+   
+   Por: doszapro
+
+22/07/2025
+-- ACBrLibNFSeConfig.pas, ACBrLibNFSeConsts.pas --
+[+] Expoe a propriedade DataCompetenciaCompleta na ACBrLib
+    Por: doszapro
+
+14/07/2025
+-- ACBrNFSeBase.php,ACBrNFSeMT.h,ACBrNFSeMT.php,ACBrNFSeServicosMT.php,ACBrNFSeST.h,ACBrNFSeST.php --
+[*] #TK-7345 - Corrigida assinatura do m�todo NFSE_Emitir alterando o par�metro aImprimir de char para long.
+    Por: Renato Rubinho
+
+10/07/2025
+-- ACBrLibNFSeBase, ACBrLibNFSeConsts --
+[*] #TK-7323 - N�o carrega as RPS - fun��o NFSE_CarregarLoteXML
+    Por: Antonio Carlos Junior
+
+17/06/2025
+-- ACBrLibNFSeRespostas --
+[*] #TK-7204: Adiciona no retorno do ConsultarNFSePorRps os campos: NumeroNota e Data (Data de emiss�o da nota).
+   Por: Italo Giurizzato Junior
+
+08/05/2025
+-- ACBrLibNFSe.lpr, ACBrLibNFSeBase, ACBrLibNFSeMT, ACBrLibNFSeST, ACBrLibNFSeStaticImport, ACBrLibNFSeStaticImportMT --
+[+] #TK-7027: Adiciona novo m�todo NFSE_ObterXMLRps
+   Por: Diego Folieni
+
+05/03/2025
+-- ACBrLibNFSe.lpi, ACBrLibNFSeDemo.lpi, ACBrLibNFSeConsoleMT.lpi e ACBrLibNFSeConsoleMTDemo.lpi--
+[*] Realizado ajustes nos paths para compila��o com os novos scripts do Jenkins.
+    Por: Antonio Carlos Junior
+
+25/02/2025
+-- ACBrLibNFSeConsoleMT.lpi, ACBrLibNFSeConsoleMTDemo.lpi --
+[+] Adicionado novo Projeto, 100% CONSOLE e MT vers�o Pro e Demonstra��o.
+[+] Compat�vel com compila��o em Linux 64 e Android 32 e 64
+    Por: Antonio Carlos Junior / Elton Barbosa / Victor Gonzales
+
+16/10/2024
+-- Diversos --
+[+] #TK-4956-2: Implementados programas de exemplo em PHP da NFSe ST e MT.
+-- ACBrComum.php --
+[*] Implementadas func�es para identificar se arquivo � xml ou ini, convers�o de Data de texto para double e setar path das depend�ncias 
+-- ACBrLibNFSeBase --
+[*] #TK-4956-2: Codificado em base64 o retorno do m�todo ObterDANFSE do padr�o nacional
+   Por: Renato Rubinho 
+
+23/09/2024
+-- ACBrLibNFSeRespostas --
+[*] #TK-4228: Adiciona chamada ao ACBrStr para mostrar corretamente o modo envio na resposta.
+   Por: Diego Folieni 
+
+14/08/2024
+--- ACBrLibNFSeBase, ACBrLibNFSeST, ACBrLibNFSeMT,
+    ACBrLibNFSeStaticImportST, ACBrLibNFSeStaticImportMT, ACBrLibNFSeRespostas ---
+[*] Ajustes para usar 'PAnsiChar' no lugar de 'PChar' e 'Integer' ao inves de 'LongInt'
+[*] Ajustes para usar 'ConverterStringEntrada' e 'ConverterStringSaida'
+    Por: Antonio Carlos Junior
+
+15/07/2024
+-- ACBrLibNFSeRespostas --
+[*] Remove a Data das informa��es de identifica��o que foram adicionadas.
+    Por: Diego Folieni
+[*] Adiciona Numero da nota e mais algumas informa��es de identifica��o na resposta que recebe as informa��es do resumo.
+    Por: Diego Folieni
+
+31/05/2024
+-- ACBrLibNFSeRespostas --
+[*] Melhora a resposta do Cancelamento e do ObterInformacoesProvedor.
+    Por: Diego Folieni
+
+21/05/2024
+--- ACBrLibNFSeConfig ---
+[+] Implementado conversor para visar a corre��o da propriedade Produ��o na se��o DANFSE - #TK-5453 
+    Por: Antonio Carlos Junior, Diego Folieni
+
+13/03/2024
+--- Diversos ---
+[+] Implementa o m�todo NFSE_CarregarLoteXML
+    Por: Diego Folieni
+
+06/03/2024
+--- Diversos ---
+[+] Implementado m�todo NFSE_ConsultarLinkNFSe e configurada chamada nos programas de exemplo em c# e java.
+    Por: Renato Rubinho
+--- ACBrLib.NFSeMT.csproj, ACBrLib.NFSe.csproj ---
+[*] Publicados novos pacotes nugets.
+    Por: Renato Rubinho
+
+07/02/2024
+--- ACBrLibNFSeStaticImport ---
+[*] Corre��o nome do m�todo NFSE_ConsultaNFSePorFaixa para NFSE_ConsultarNFSePorFaixa
+    Por: Antonio Carlos Junior
+
+15/12/2023
+-- Diversos --
+[+] Adiciona o m�todo NFSe_ObterInformacoesProvedor
+   Por: Diego Folieni
+
+27/11/2023
+-- ACBrNFSeLibConfig --
+[*] Corrige informa��o Tomador.Endereco da se��o [DANFSe] que estava sendo salva incorretamente.
+    Por: Diego Folieni
+
+22/11/2023
+--- ACBrLibNFSeRespostas ---
+[*] Adicionado Lista de Resumos - #TK-4758
+    Por: Antonio Carlos Junior
+
+14/11/2023
+--- ACBrLibNFSeBase, ACBrLibNFSeST, ACBrLibNFSeMT, ACBrLibNFSeStaticImport, ACBrLibNFSeStaticImportMT ---
+[+] Inclus�o novo m�todo: NFSE_SalvarPDF
+    Por: Antonio Carlos Junior
+
+23/06/2023
+--- ACBrLibNFSeST, ACBrLibNFSeMT ---
+[*] Corre��o parametros dos m�todos
+    Por: Antonio Carlos Junior
+
+21/06/2023
+--- ACBrLibNFSeConfig, ACBrLibNFSeDataModule ---
+[*] Corre��o da Procedure LerParams, removido da unit ACBrLibNFSeConfig e passado para o DataModule
+    Por: Antonio Carlos Junior / Elton Barbosa
+
+19/06/2023
+--- ACBrLibNFSeStaticImportMT ---
+[*] Ajuste unit ACBrLibNFSeStaticImportMT
+    Por: Antonio Carlos Junior
+
+14/06/2023
+--- ACBrLibNFSeBase, ACBrLibNFSeRespostas ---
+[*] Corre��o no m�todo e resposta NFSE_GerarLote
+    Por: Antonio Carlos Junior
+
+12/06/2023
+--- ACBrLibNFSeBase, ACBrLibNFSeConsts, ACBrLibNFSeRespostas, ACBrLibNFSeStaticImport, ACBrLibNFSeStaticImportMT, ACBrLibNFSeST, ACBrLibNFSeMT ---
+[+] Novos m�todos ACBrLibNFSe para uso do Layout no Padr�o Nacional
+    Por: Antonio Carlos Junior
+
+31/05/2023
+--- ACBrLibNFSeBase, ACBrLibNFSeResposta ---
+[*] Ajuste no m�todo NFSE_LinkNFSe para retornar um LinkNFSe
+[*] Novos campos para retornar Erros e Alertas TLibNFSeServiceResposta
+    Contribui��o: Emerson Teixeira / Revis�o: Diego Foliene, Antonio Carlos Junior
+
+30/02/2023
+--- ACBrLibNFSeDataModule ---
+[*] Corre��o nas Procedures ConfigurarImpressao e FinalizarImpressao para evitar de ocorrer Access Violation
+    Por: Antonio Carlos Junior
+
+25/05/2023
+--- ACBrLibNFSeRespostas ---
+[*] Novos campos na resposta para o m�todo Emitir
+    https://www.projetoacbr.com.br/forum/topic/72328-ajuste-no-retorno-da-resposta-ao-emitir-uma-nfse-pela-lib-acbrlibnfse/
+    Contribui��o: Emerson Teixeira / Revis�o: Antonio Carlos Junior
+
+24/05/2023
+--- ACBrLibNFSeBase ---
+[*] Corre��o dos m�todos ConsultarNFSeServicoPrestadoPorNumero e ConsultarNFSeServicoTomadoPorPeriodo
+    Por: Antonio Carlos Junior
+
+02/05/2023
+--- ACBrLibNFSeDemo.lpi ---
+[+] Cria��o vers�o Demonstra��o ACBrLibNFSe
+    Por: Antonio Carlos Junior
+
+25/04/2023
+--- ACBrLibNFSeBase ---
+[*] Corre��o parametro TipoPeriodo dos m�todos de Consulta ACBrLibNFSe.
+    Por: Antonio Carlos Junior
+
+18/04/2023
+--- ACBrLibNFSeBase ---
+[*] Corre��o variaveis que n�o estavam sendo utilizadas.
+    Por: Antonio Carlos Junior
+
+17/04/2023
+--- ACBrLibNFSeBase ---
+[*] Remo��o da variavel Response dos m�todos para corre��o de A.V
+    Por: Antonio Carlos Junior e Elton Barbosa
+
+12/04/2023
+--- ACBrLibNFSe, ACBrLibNFSeConsts, ACBrLibNFSeStaticImport, ACBrLibNFSeStaticImportMT ---
+[*] Inclus�o m�todos que estavam faltando na unit ACBrLibNFSe, ACBrLibNFSeStaticImport e ACBrLibNFSeStaticImportMT
+    Por: Antonio Carlos Junior
+
+23/03/2023
+--- ACBrLibNFSeBase, ACBrLibNFSeConsts, ACBrLibNFSeStaticImport, ACBrLibNFSeStaticImportMT ---
+[*] Ajustes para realiza��o dos testes unit�rios
+    Por: Antonio Carlos Junior 
+
+03/03/2023
+--- ACBrLibNFSeBase, ACBrLibNFSeResposta, ACBrLibNFSeConsts, ACBrLibNFSeST, ACBrLibNFSeMT, ACBrLibNFSeStaticImport, ACBrLibNFSeStaticImportMT ---
+[*] Novos m�todos implementados e corre��es na unit ACBrLibNFSeBase
+    Por: Antonio Carlos Junior
+
+10/02/2023
+--- ACBrLibNFSeBase, ACBrLibNFSeRespostas ---
+[*] Novos m�todos implementados e adicionado classes bases de Resposta para m�todos NFSe.
+    Por: Antonio Carlos Junior
+
+24/01/2023
+--- ACBrLibNFSe ---
+[*] Ajustes ACBrLibNFSe
+    Por: Antonio Carlos Junior
+
+11/01/2023
+--- ACBrLibNFSeBase ---
+[-] Corre��o para convers�o das respostas com Erros, em ANSI, se assim estiver configurado
+	Por: Antonio Carlos Junior
+
+16/03/2021
+--- ACBrLiNFSeResposta, ACBrLibNFSeConsts ---
+[+] Adicionado classes bases de Resposta para m�todos NFSe.
+    Por: Jos� M S Junior
+
+

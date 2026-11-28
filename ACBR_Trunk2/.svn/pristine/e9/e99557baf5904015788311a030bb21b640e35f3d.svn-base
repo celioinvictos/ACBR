@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <ProjectSession>
+    <PathDelim Value="\"/>
+    <Version Value="12"/>
+    <BuildModes Active="Default"/>
+    <Units>
+      <Unit>
+        <Filename Value="AcbrBoletoDemo.lpr"/>
+        <IsPartOfProject Value="True"/>
+        <IsVisibleTab Value="True"/>
+        <CursorPos Y="9"/>
+        <UsageCount Value="20"/>
+        <Loaded Value="True"/>
+        <DefaultSyntaxHighlighter Value="Delphi"/>
+      </Unit>
+      <Unit>
+        <Filename Value="uDemoBoleto.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="frmDemoBoleto"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <EditorIndex Value="1"/>
+        <TopLine Value="71"/>
+        <CursorPos X="24" Y="73"/>
+        <UsageCount Value="20"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+        <DefaultSyntaxHighlighter Value="Delphi"/>
+      </Unit>
+    </Units>
+    <JumpHistory HistoryIndex="3">
+      <Position>
+        <Filename Value="uDemoBoleto.pas"/>
+        <Caret Line="347" Column="46" TopLine="343"/>
+      </Position>
+      <Position>
+        <Filename Value="uDemoBoleto.pas"/>
+        <Caret Line="70" Column="24" TopLine="68"/>
+      </Position>
+      <Position>
+        <Filename Value="uDemoBoleto.pas"/>
+        <Caret Line="74" Column="24" TopLine="72"/>
+      </Position>
+      <Position>
+        <Filename Value="uDemoBoleto.pas"/>
+        <Caret Line="73" Column="24" TopLine="71"/>
+      </Position>
+    </JumpHistory>
+    <RunParams>
+      <FormatVersion Value="2"/>
+      <Modes ActiveMode=""/>
+    </RunParams>
+  </ProjectSession>
+  <SkipCheckLCLInterfaces Value="True"/>
+</CONFIG>
