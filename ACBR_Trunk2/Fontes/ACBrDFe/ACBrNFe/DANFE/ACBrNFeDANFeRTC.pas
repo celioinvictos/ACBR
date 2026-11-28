@@ -233,7 +233,18 @@ end;
 function TACBrNFeDANFeRTC.Emitente: TACBrNFeDANFeRTCEmitente;
 begin
   Result.CRT := DescricaoCRT;
-  Result.TipoRegimeApuracao := '';
+  case FNFe.Emit.tpRegimeIBSCBS of
+    trSNRegimeRegular:
+      Result.TipoRegimeApuracao := '1 - Simples Nacional com apura'#231#227'o de IBS/CBS pelo Regime Regular';
+    trNormalPendenteCRT1SemRegimeRegular:
+      Result.TipoRegimeApuracao := '2 - Pendente SN (CRT 1) sem op'#231#227'o pelo Regime Regular';
+    trNormalPendenteCRT2SemRegimeRegular:
+      Result.TipoRegimeApuracao := '3 - Pendente SN (CRT 2) sem op'#231#227'o pelo Regime Regular';
+    trNormalPendenteCRT12RegimeRegular:
+      Result.TipoRegimeApuracao := '4 - Pendente SN (CRT 1/2) com op'#231#227'o pelo Regime Regular';
+  else
+    Result.TipoRegimeApuracao := '';
+  end;
 end;
 
 function TACBrNFeDANFeRTC.TotalNota: TACBrNFeDANFeRTCTotalNota;
